@@ -342,1000 +342,708 @@
 <!-- Embedded snapshot of boot.log so the page also works when opened directly (file://).
      Refresh after editing boot.log by running:  python3 sync-log.py  -->
 <script type="text/plain" id="bootlog">
-  7.11 [sdcard] pieeprom.upd not found
-  7.11 [sdcard] recover4.elf not found
-  7.12 [sdcard] recovery.elf not found
-  7.53 Read start4.elf bytes  2305632 hnd 0xa511
-  7.57 Read fixup4.dat bytes     5499 hnd 0x6074
-  7.16 0x00b03115 0x00000000 0x00003fff
-  7.16 MEM GPU: 76 ARM: 948 TOTAL: 1024
-  7.20 Starting start4.elf @ 0xfec00200 partition 1
-  7.47 XHCI-STOP
-  7.47 xHC0 ver: 256 HCS: 05000420 fc000031 00e70004 HCC: 002841eb
-  7.48 USBSTS 18
-  7.48 PCI0 reset
-  7.57 +
+  7.23 [sdcard] pieeprom.upd not found
+  7.23 [sdcard] recover4.elf not found
+  7.23 [sdcard] recovery.elf not found
+  7.67 Read start4.elf bytes  2305632 hnd 0xa509
+  7.72 Read fixup4.dat bytes     5499 hnd 0x6064
+  7.30 0x00b03115 0x00000000 0x00003fff
+  7.31 MEM GPU: 76 ARM: 948 TOTAL: 1024
+  7.34 Starting start4.elf @ 0xfec00200 partition 1
+  7.59 XHCI-STOP
+  7.59 xHC0 ver: 256 HCS: 05000420 fc000031 00e70004 HCC: 002841eb
+  7.59 USBSTS 18
+  7.60 PCI0 reset
+  7.69 +
 
-MESS:00:00:07.588047:0: arasan: arasan_emmc_open
-MESS:00:00:07.589703:0: arasan: arasan_emmc_set_clock C0: 0x00800000 C1: 0x000e0047 emmc: 200000000 actual: 390625 div: 0x00000100 target: 400000 min: 400000 max: 400000 delay: 5
-MESS:00:00:07.709942:0: arasan: arasan_emmc_set_clock C0: 0x00800000 C1: 0x000e0047 emmc: 200000000 actual: 390625 div: 0x00000100 target: 400000 min: 400000 max: 400000 delay: 5
-MESS:00:00:07.722811:0: arasan: arasan_emmc_set_clock C0: 0x00800f00 C1: 0x000e0047 emmc: 200000000 actual: 390625 div: 0x00000100 target: 400000 min: 390000 max: 400000 delay: 5
-MESS:00:00:07.756331:0: boot-part: 1 fs-type: 0
-MESS:00:00:07.757743:0: boot-part: 1 fs-type: 3
-MESS:00:00:07.762121:0: arasan: arasan_emmc_set_clock C0: 0x00800f06 C1: 0x000e0207 emmc: 200000000 actual: 50000000 div: 0x00000002 target: 50000000 min: 0 max: 50000000 delay: 1
-MESS:00:00:08.059631:0: brfs: File read: /mfs/sd/config.txt
-MESS:00:00:08.062419:0: board: boardrev b03115 otp b03115
-MESS:00:00:08.067292:0: brfs: File read: 283 bytes
-MESS:00:00:08.093651:0: HDMI0:EDID error reading EDID block 0 attempt 0
-MESS:00:00:08.098159:0: HDMI0:EDID giving up on reading EDID block 0
-MESS:00:00:08.115355:0: HDMI1:EDID error reading EDID block 0 attempt 0
-MESS:00:00:08.119855:0: HDMI1:EDID giving up on reading EDID block 0
-MESS:00:00:08.125878:0: brfs: File read: /mfs/sd/config.txt
-MESS:00:00:08.588651:0: gpioman: gpioman_get_pin_num: pin DISPLAY_DSI_PORT not defined
-MESS:00:00:08.594195:0: gpioman: gpioman_get_pin_num: pin DISPLAY_DSI_PORT not defined
-MESS:00:00:08.603236:0: *** Restart logging
-MESS:00:00:08.605008:0: brfs: File read: 283 bytes
-MESS:00:00:08.614669:0: hdmi: HDMI0:EDID error reading EDID block 0 attempt 0
-MESS:00:00:08.619699:0: hdmi: HDMI0:EDID giving up on reading EDID block 0
-MESS:00:00:08.630322:0: hdmi: HDMI0:EDID error reading EDID block 0 attempt 0
-MESS:00:00:08.635347:0: hdmi: HDMI0:EDID giving up on reading EDID block 0
-MESS:00:00:08.640945:0: hdmi: HDMI:hdmi_get_state is deprecated, use hdmi_get_display_state instead
-MESS:00:00:08.654736:0: hdmi: HDMI1:EDID error reading EDID block 0 attempt 0
-MESS:00:00:08.659757:0: hdmi: HDMI1:EDID giving up on reading EDID block 0
-MESS:00:00:08.670379:0: hdmi: HDMI1:EDID error reading EDID block 0 attempt 0
-MESS:00:00:08.675408:0: hdmi: HDMI1:EDID giving up on reading EDID block 0
-MESS:00:00:08.681005:0: hdmi: HDMI:hdmi_get_state is deprecated, use hdmi_get_display_state instead
-MESS:00:00:08.689771:0: HDMI0: hdmi_pixel_freq_limit: 300000000
-MESS:00:00:08.695412:0: HDMI1: hdmi_pixel_freq_limit: 300000000
-MESS:00:00:08.717107:0: brfs: File read: /mfs/sd/bcm2711-rpi-4-b.dtb
-MESS:00:00:08.720356:0: Loaded 'bcm2711-rpi-4-b.dtb' to 0x10000 size 0xdc57
-MESS:00:00:08.740683:0: brfs: File read: 56407 bytes
-MESS:00:00:08.768657:0: brfs: File read: /mfs/sd/config.txt
-MESS:00:00:08.771149:0: brfs: File read: 283 bytes
-MESS:00:00:08.775999:0: brfs: File read: /mfs/sd/overlays/vc4-kms-v3d.dtbo
-MESS:00:00:08.800379:0: Failed to open command line file 'cmdline.txt'
-MESS:00:00:08.926071:0: brfs: File read: /mfs/sd/armstub.bin
-MESS:00:00:08.928622:0: Loaded 'armstub.bin' to 0x0 size 0x100
-MESS:00:00:08.934192:0: brfs: File read: 256 bytes
-MESS:00:00:09.708659:0: brfs: File read: /mfs/sd/kernel8-pi4.img
-MESS:00:00:09.711565:0: Loaded 'kernel8-pi4.img' to 0x200000 size 0x892000
-MESS:00:00:09.726843:0: Kernel relocated to 0x80000
-MESS:00:00:09.728610:0: Device tree loaded to 0x10000 (size 0xe1f9)
-MESS:00:00:09.736851:0: uart: Set PL011 baud rate to 103448.300000 Hz
-MESS:00:00:09.743681:0: uart: Baud rate change done...
-MESS:00:00:09.745703:0:
-[INFO 4.691811s] Logging enabled
-[DEBUG 4.694018s] _binary_font_psf_start: 0xFFFF80000009A7D0
-[DEBUG 4.699456s] _binary_font_psf_end: 0xFFFF80000009D351
-[DEBUG 4.704724s] _binary_font_psf_size: 0x2B81
-[DEBUG 4.709027s] Loaded PSF2 font.
-[INFO 4.712456s] Enabling interrupt controller...
-[INFO 4.716754s] Enabling system timers...
-[INFO 4.720617s] Enabling SD...
-[DEBUG 4.723524s] Resetting SD card...
-[DEBUG 5.045117s] MEMORY OCR: FF80
-[DEBUG 5.067501s] EMMC_SLEEPING: 0xFF8000
-[DEBUG 5.650553s] EMMC Card reset!
-[INFO 5.652929s] Initializing kernel heap...
-[INFO 5.656980s] Enabling system scheduler...
-[INFO 5.661165s] Initializing filesystem...
-[INFO 5.676224s] Parsing ext4 filesystem...
-[INFO 5.679390s] SUPERBLOCK VOLUME: rootfs
-[INFO 5.683253s] SUPERBLOCK MAGIC: 0xEF53
-[INFO 5.687028s] BLOCK SIZE: 0x1000
-[INFO 5.690277s] INODE SIZE: 0x80
-[INFO 5.693351s] INODES PER BLOCK: 32
-[INFO 5.756466s] Initializing device drivers...
-[INFO 5.760222s] Initializing keyboard handler...
-[INFO 5.764480s] Enabling physical timer...
-[INFO 5.768412s] Enabling virtual timer...
-[INFO 5.772276s] Priming physical timer...
-[INFO 5.776139s] Hardware initialization complete.
+MESS:00:00:07.702319:0: arasan: arasan_emmc_open
+MESS:00:00:07.703976:0: arasan: arasan_emmc_set_clock C0: 0x00800000 C1: 0x000e0047 emmc: 200000000 actual: 390625 div: 0x00000100 target: 400000 min: 400000 max: 400000 delay: 5
+MESS:00:00:07.824209:0: arasan: arasan_emmc_set_clock C0: 0x00800000 C1: 0x000e0047 emmc: 200000000 actual: 390625 div: 0x00000100 target: 400000 min: 400000 max: 400000 delay: 5
+MESS:00:00:07.837079:0: arasan: arasan_emmc_set_clock C0: 0x00800f00 C1: 0x000e0047 emmc: 200000000 actual: 390625 div: 0x00000100 target: 400000 min: 390000 max: 400000 delay: 5
+MESS:00:00:07.870601:0: boot-part: 1 fs-type: 0
+MESS:00:00:07.872013:0: boot-part: 1 fs-type: 3
+MESS:00:00:07.876392:0: arasan: arasan_emmc_set_clock C0: 0x00800f06 C1: 0x000e0207 emmc: 200000000 actual: 50000000 div: 0x00000002 target: 50000000 min: 0 max: 50000000 delay: 1
+MESS:00:00:08.199471:0: brfs: File read: /mfs/sd/config.txt
+MESS:00:00:08.202257:0: board: boardrev b03115 otp b03115
+MESS:00:00:08.207133:0: brfs: File read: 283 bytes
+MESS:00:00:08.233464:0: HDMI0:EDID error reading EDID block 0 attempt 0
+MESS:00:00:08.237972:0: HDMI0:EDID giving up on reading EDID block 0
+MESS:00:00:08.255169:0: HDMI1:EDID error reading EDID block 0 attempt 0
+MESS:00:00:08.259670:0: HDMI1:EDID giving up on reading EDID block 0
+MESS:00:00:08.267736:0: brfs: File read: /mfs/sd/config.txt
+MESS:00:00:08.728641:0: gpioman: gpioman_get_pin_num: pin DISPLAY_DSI_PORT not defined
+MESS:00:00:08.734189:0: gpioman: gpioman_get_pin_num: pin DISPLAY_DSI_PORT not defined
+MESS:00:00:08.743221:0: *** Restart logging
+MESS:00:00:08.744997:0: brfs: File read: 283 bytes
+MESS:00:00:08.754659:0: hdmi: HDMI0:EDID error reading EDID block 0 attempt 0
+MESS:00:00:08.759689:0: hdmi: HDMI0:EDID giving up on reading EDID block 0
+MESS:00:00:08.770312:0: hdmi: HDMI0:EDID error reading EDID block 0 attempt 0
+MESS:00:00:08.775336:0: hdmi: HDMI0:EDID giving up on reading EDID block 0
+MESS:00:00:08.780934:0: hdmi: HDMI:hdmi_get_state is deprecated, use hdmi_get_display_state instead
+MESS:00:00:08.794726:0: hdmi: HDMI1:EDID error reading EDID block 0 attempt 0
+MESS:00:00:08.799747:0: hdmi: HDMI1:EDID giving up on reading EDID block 0
+MESS:00:00:08.810368:0: hdmi: HDMI1:EDID error reading EDID block 0 attempt 0
+MESS:00:00:08.815397:0: hdmi: HDMI1:EDID giving up on reading EDID block 0
+MESS:00:00:08.820995:0: hdmi: HDMI:hdmi_get_state is deprecated, use hdmi_get_display_state instead
+MESS:00:00:08.829760:0: HDMI0: hdmi_pixel_freq_limit: 300000000
+MESS:00:00:08.835401:0: HDMI1: hdmi_pixel_freq_limit: 300000000
+MESS:00:00:08.859046:0: brfs: File read: /mfs/sd/bcm2711-rpi-4-b.dtb
+MESS:00:00:08.862296:0: Loaded 'bcm2711-rpi-4-b.dtb' to 0x10000 size 0xdc57
+MESS:00:00:08.882626:0: brfs: File read: 56407 bytes
+MESS:00:00:08.912605:0: brfs: File read: /mfs/sd/config.txt
+MESS:00:00:08.915097:0: brfs: File read: 283 bytes
+MESS:00:00:08.919954:0: brfs: File read: /mfs/sd/overlays/vc4-kms-v3d.dtbo
+MESS:00:00:08.944254:0: Failed to open command line file 'cmdline.txt'
+MESS:00:00:09.072704:0: brfs: File read: /mfs/sd/armstub.bin
+MESS:00:00:09.075256:0: Loaded 'armstub.bin' to 0x0 size 0x100
+MESS:00:00:09.080826:0: brfs: File read: 256 bytes
+MESS:00:00:09.926010:0: brfs: File read: /mfs/sd/kernel8-pi4.img
+MESS:00:00:09.928916:0: Loaded 'kernel8-pi4.img' to 0x200000 size 0x893000
+MESS:00:00:09.944200:0: Kernel relocated to 0x80000
+MESS:00:00:09.945967:0: Device tree loaded to 0x10000 (size 0xe1f9)
+MESS:00:00:09.954210:0: uart: Set PL011 baud rate to 103448.300000 Hz
+MESS:00:00:09.961027:0: uart: Baud rate change done...
+MESS:00:00:09.963060:0:[INFO 3.479786s] Logging enabled
+[DEBUG 3.481993s] _binary_font_psf_start: 0xFFFF80000009BF40
+[DEBUG 3.487431s] _binary_font_psf_end: 0xFFFF80000009EAC1
+[DEBUG 3.492699s] _binary_font_psf_size: 0x2B81
+[DEBUG 3.497002s] Loaded PSF2 font.
+[INFO 3.500428s] Enabling interrupt controller...
+[INFO 3.504729s] Enabling system timers...
+[INFO 3.508592s] Enabling SD...
+[DEBUG 3.511500s] Resetting SD card...
+[DEBUG 3.833090s] MEMORY OCR: FF80
+[DEBUG 3.855474s] EMMC_SLEEPING: 0xFF8000
+[DEBUG 4.438523s] EMMC Card reset!
+[INFO 4.440900s] Initializing kernel heap...
+[INFO 4.444948s] Enabling system scheduler...
+[INFO 4.449259s] Initializing filesystem...
+[INFO 4.464190s] Parsing ext4 filesystem...
+[INFO 4.467356s] SUPERBLOCK VOLUME: rootfs
+[INFO 4.471219s] SUPERBLOCK MAGIC: 0xEF53
+[INFO 4.474995s] BLOCK SIZE: 0x1000
+[INFO 4.478244s] INODE SIZE: 0x80
+[INFO 4.481317s] INODES PER BLOCK: 32
+[INFO 4.544398s] Initializing device drivers...
+[INFO 4.548155s] Initializing keyboard handler...
+[INFO 4.552408s] Enabling physical timer...
+[INFO 4.556344s] Enabling virtual timer...
+[INFO 4.560208s] Priming physical timer...
+[INFO 4.564071s] Hardware initialization complete.
 
-[INFO 5.781080s] Opening path '/bin/jsh'
-[INFO 5.784616s] Looking up 'bin'...
-[INFO 5.799223s] Found inode number: 7340033
-[INFO 5.813780s] Looking up 'jsh'...
-[INFO 5.827651s] Found inode number: 7340036
-[INFO 5.842211s] '/bin/jsh' resolved successfully.
-[INFO 5.857337s] ELF Header:
-[INFO 5.859185s]   Type: 2
-[INFO 5.861644s]   Machine: 183
-[INFO 5.864541s]   Version: 1
-[INFO 5.867263s]   Entry point: 0x400200
-[INFO 5.870951s]   Program header offset: 64
-[INFO 5.874990s]   Section header offset: 134432
-[INFO 5.879380s]   Flags: 0x0
-[INFO 5.882102s]   ELF header size: 64
-[INFO 5.885614s]   Program header entry size: 56
-[INFO 5.890004s]   Program header entry count: 5
-[INFO 5.894395s]   Section header entry size: 64
-[INFO 5.898785s]   Section header entry count: 25
-[INFO 5.903263s]   Section header string table index: 24
-[INFO 5.908449s] Program header 1:
-[INFO 5.911516s]   Type: 1
-[INFO 5.913975s]   Flags: 0x5
-[INFO 5.916697s]   Offset: 0
-[INFO 5.919331s]   Virtual address: 0x400000
-[INFO 6.025997s] Program header 2:
-[INFO 6.028371s]   Type: 1
-[INFO 6.030830s]   Flags: 0x6
-[INFO 6.033552s]   Offset: 65400
-[INFO 6.036537s]   Virtual address: 0x41FF78
-[DEBUG 6.040630s] Allocated buffer block at 0xFFFF80000093A000
-[DEBUG 6.080110s] Trying to coalesce pfn 0x93A of order 0 with buddy_pfn 0x93B
-[DEBUG 6.086349s] Coalescing pfn 0x93A with pfn 0x93B
-[DEBUG 6.091180s] Trying to coalesce pfn 0x93A of order 1 with buddy_pfn 0x938
-[INFO 6.098225s] Program header 3:
-[INFO 6.101363s]   Type: 4
-[INFO 6.103821s]   Flags: 0x4
-[INFO 6.106543s]   Offset: 344
-[INFO 6.109353s]   Virtual address: 0x400158
-[INFO 6.113392s] Program header 4:
-[INFO 6.116553s]   Type: 1685382481
-[INFO 6.119802s]   Flags: 0x6
-[INFO 6.122524s]   Offset: 0
-[INFO 6.125158s]   Virtual address: 0x0
-[INFO 6.128759s] Program header 5:
-[INFO 6.131918s]   Type: 1685382482
-[INFO 6.135167s]   Flags: 0x4
-[INFO 6.137890s]   Offset: 65400
-[INFO 6.140875s]   Virtual address: 0x41FF78
-[DEBUG 6.145415s] Trying to coalesce pfn 0x91E of order 0 with buddy_pfn 0x91F
-[DEBUG 6.151955s] Syscall Number: 96
-[DEBUG 6.155293s] Syscall Number: 29
-[INFO 6.158611s] Handling IOCTL Request: fd=1, cmd=0x5413, arg=0x7FFFFFF18
-[DEBUG 6.165285s] FD: 9564288, CMD: 0x5413, ARG: 0x7FFFFFF18
-[DEBUG 6.170731s] Syscall Number: 66
+[INFO 4.568812s] Opening path '/bin/jsh'
+[INFO 4.572547s] Looking up 'bin'...
+[INFO 4.587150s] Found inode number: 7340033
+[INFO 4.601705s] Looking up 'jsh'...
+[INFO 4.615571s] Found inode number: 7340036
+[INFO 4.630129s] '/bin/jsh' resolved successfully.
+[INFO 4.645390s] ELF Header:
+[INFO 4.647239s]   Type: 2
+[INFO 4.649697s]   Machine: 183
+[INFO 4.652594s]   Version: 1
+[INFO 4.655316s]   Entry point: 0x400264
+[INFO 4.659004s]   Program header offset: 64
+[INFO 4.663043s]   Section header offset: 134832
+[INFO 4.667433s]   Flags: 0x0
+[INFO 4.670155s]   ELF header size: 64
+[INFO 4.673667s]   Program header entry size: 56
+[INFO 4.678057s]   Program header entry count: 5
+[INFO 4.682448s]   Section header entry size: 64
+[INFO 4.686838s]   Section header entry count: 25
+[INFO 4.691316s]   Section header string table index: 24
+[INFO 4.696606s] Program header 1:
+[INFO 4.699569s]   Type: 1
+[INFO 4.702028s]   Flags: 0x5
+[INFO 4.704750s]   Offset: 0
+[INFO 4.707384s]   Virtual address: 0x400000
+[INFO 4.813968s] Program header 2:
+[INFO 4.816344s]   Type: 1
+[INFO 4.818803s]   Flags: 0x6
+[INFO 4.821525s]   Offset: 65400
+[INFO 4.824510s]   Virtual address: 0x41FF78
+[DEBUG 4.828678s] Allocated buffer block at 0xFFFF800000941000
+[DEBUG 4.868065s] Trying to coalesce pfn 0x941 of order 0 with buddy_pfn 0x940
+[INFO 4.874326s] Program header 3:
+[INFO 4.877465s]   Type: 4
+[INFO 4.879923s]   Flags: 0x4
+[INFO 4.882645s]   Offset: 344
+[INFO 4.885455s]   Virtual address: 0x400158
+[INFO 4.889494s] Program header 4:
+[INFO 4.892655s]   Type: 1685382481
+[INFO 4.895904s]   Flags: 0x6
+[INFO 4.898625s]   Offset: 0
+[INFO 4.901260s]   Virtual address: 0x0
+[INFO 4.904860s] Program header 5:
+[INFO 4.908020s]   Type: 1685382482
+[INFO 4.911270s]   Flags: 0x4
+[INFO 4.913991s]   Offset: 65400
+[INFO 4.916977s]   Virtual address: 0x41FF78
+[DEBUG 4.921037s] Syscall Number: 96
+[DEBUG 4.924368s] Syscall Number: 29
+[INFO 4.927690s] Handling IOCTL Request: fd=1, cmd=0x5413, arg=0x7FFFFFEF8
+[DEBUG 4.934363s] FD: 9539904, CMD: 0x5413, ARG: 0x7FFFFFEF8
+[DEBUG 4.939809s] Syscall Number: 66
 Made it to MUSL main()
-[DEBUG 6.176175s] Syscall Number: 299
-[INFO 6.224812s] .
-[INFO 6.225784s] ..
-[INFO 6.227628s] ls
-[INFO 6.229472s] pwd
-[INFO 6.231404s] jsh
-[INFO 6.233335s] cd
-[DEBUG 6.235182s] Syscall Number: 214
-[INFO 6.238603s] Heap VMA not initialized.
-[DEBUG 6.242478s] Syscall Number: 214
-[INFO 6.245890s] Found heap VMA with [0x421000, 0x421000]
-[DEBUG 6.251077s] EL0 fault @ 0x421000 (idx0=0 idx1=0 idx2=2 idx3=33)
-[DEBUG 6.257304s] VMAs found for process: 
-[INFO 6.261168s] 	[0x7FFFFE000, 0x800000000] -> false
-[INFO 6.265997s] 	[0x421000, 0x422000] -> true
-[DEBUG 6.270213s] L2 entry: type=1 (1=table, 3=block) value=0x92F003
-[DEBUG 6.276358s] Page not marked for COW.
-[DEBUG 6.280364s] Syscall Number: 66
-Used malloc yippee (test = 0xd, *test = 100)
-[DEBUG 6.287602s] Syscall Number: 56
-ls hello_world
-[DEBUG 9.842387s] Syscall Number: 135
-[DEBUG 9.845098s] Syscall Number: 135
-[DEBUG 9.848522s] Syscall Number: 220
-[DEBUG 9.852121s] CLONE L3[0] marked COW, PTE=0xA000000092CFCB
-[DEBUG 9.857714s] CLONE L3[1] marked COW, PTE=0xA0000000930FCB
-[DEBUG 9.863184s] CLONE L3[2] marked COW, PTE=0xA0000000931FCB
-[DEBUG 9.868804s] CLONE L3[3] marked COW, PTE=0xA0000000932FCB
-[DEBUG 9.874423s] CLONE L3[4] marked COW, PTE=0xA0000000933FCB
-[DEBUG 9.880043s] CLONE L3[5] marked COW, PTE=0xA0000000934FCB
-[DEBUG 9.885662s] CLONE L3[6] marked COW, PTE=0xA0000000935FCB
-[DEBUG 9.891282s] CLONE L3[7] marked COW, PTE=0xA0000000936FCB
-[DEBUG 9.896901s] CLONE L3[8] marked COW, PTE=0xA0000000937FCB
-[DEBUG 9.902529s] CLONE L3[31] marked COW, PTE=0xE0000000938FCB
-[DEBUG 9.908228s] CLONE L3[32] marked COW, PTE=0xE0000000939FCB
-[DEBUG 9.913935s] CLONE L3[33] marked COW, PTE=0xE000000091EFCB
-[DEBUG 9.920654s] CLONE L3[511] marked COW, PTE=0xE000000093AFCB
-[DEBUG 9.926262s] Parent process memprofile: 
-Profiling memory starting from L0 '0xFFFF80000092B000'
-	lv 3: Leaf node address: 0x92C000
-		Addr 0x92C000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x930000
-		Addr 0x930000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x931000
-		Addr 0x931000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x932000
-		Addr 0x932000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x933000
-		Addr 0x933000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
+[DEBUG 4.945281s] Syscall Number: 66
+Argc: 0
+[DEBUG 4.949382s] Syscall Number: 299
+[INFO 4.998000s] .
+[INFO 4.998973s] ..
+[INFO 5.000816s] ls
+[INFO 5.002660s] pwd
+[INFO 5.004592s] jsh
+[INFO 5.006524s] cd
+[INFO 5.008368s] cat
+[DEBUG 5.010301s] Syscall Number: 214
+[INFO 5.013723s] Heap VMA not initialized.
+[DEBUG 5.017603s] Syscall Number: 214
+[INFO 5.021010s] Found heap VMA with [0x421000, 0x421000]
+[DEBUG 5.026194s] EL0 fault @ 0x421000 (idx0=0 idx1=0 idx2=2 idx3=33)
+[DEBUG 5.032424s] VMAs found for process: 
+[INFO 5.036288s] 	[0x7FFE00000, 0x800000000] -> false
+[INFO 5.041117s] 	[0x421000, 0x422000] -> true
+[DEBUG 5.045333s] L2 entry: type=1 (1=table, 3=block) value=0x936003
+[DEBUG 5.051478s] Page not marked for COW.
+[DEBUG 5.055440s] Syscall Number: 66
+Used malloc yippee (test = 0x421000, *test = 100)
+[DEBUG 5.063160s] Syscall Number: 56
+ls /
+[DEBUG 7.193353s] Syscall Number: 135
+[DEBUG 7.196059s] Syscall Number: 135
+[DEBUG 7.199483s] Syscall Number: 220
+[DEBUG 7.203015s] CLONE L3[0] marked COW, PTE=0xA0000000934FCB
+[DEBUG 7.208571s] CLONE L3[1] marked COW, PTE=0xA0000000937FCB
+[DEBUG 7.214145s] CLONE L3[2] marked COW, PTE=0xA0000000938FCB
+[DEBUG 7.219764s] CLONE L3[3] marked COW, PTE=0xA0000000939FCB
+[DEBUG 7.225384s] CLONE L3[4] marked COW, PTE=0xA000000093AFCB
+[DEBUG 7.231003s] CLONE L3[5] marked COW, PTE=0xA000000093BFCB
+[DEBUG 7.236623s] CLONE L3[6] marked COW, PTE=0xA000000093CFCB
+[DEBUG 7.242242s] CLONE L3[7] marked COW, PTE=0xA000000093DFCB
+[DEBUG 7.247862s] CLONE L3[8] marked COW, PTE=0xA000000093EFCB
+[DEBUG 7.253490s] CLONE L3[31] marked COW, PTE=0xE000000093FFCB
+[DEBUG 7.259188s] CLONE L3[32] marked COW, PTE=0xE0000000940FCB
+[DEBUG 7.264896s] CLONE L3[33] marked COW, PTE=0xE0000000941FCB
+[DEBUG 7.271510s] CLONE L3[511] marked COW, PTE=0xE0000000930FCB
+[DEBUG 7.277082s] Parent process memprofile: 
+Profiling memory starting from L0 '0xFFFF80000092E000'
 	lv 3: Leaf node address: 0x934000
 		Addr 0x934000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x935000
-		Addr 0x935000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x936000
-		Addr 0x936000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
 	lv 3: Leaf node address: 0x937000
 		Addr 0x937000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
 	lv 3: Leaf node address: 0x938000
 		Addr 0x938000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
 	lv 3: Leaf node address: 0x939000
 		Addr 0x939000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x91E000
-		Addr 0x91E000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
 	lv 3: Leaf node address: 0x93A000
 		Addr 0x93A000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-Pages free: [259771/262144] | 99.094772%
-[DEBUG 10.089580s] New child process memprofile: 
-Profiling memory starting from L0 '0xFFFF80000093D000'
-	lv 3: Leaf node address: 0x92C000
-		Addr 0x92C000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
+	lv 3: Leaf node address: 0x93B000
+		Addr 0x93B000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
+	lv 3: Leaf node address: 0x93C000
+		Addr 0x93C000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
+	lv 3: Leaf node address: 0x93D000
+		Addr 0x93D000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
+	lv 3: Leaf node address: 0x93E000
+		Addr 0x93E000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
+	lv 3: Leaf node address: 0x93F000
+		Addr 0x93F000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
+	lv 3: Leaf node address: 0x940000
+		Addr 0x940000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
+	lv 3: Leaf node address: 0x941000
+		Addr 0x941000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
 	lv 3: Leaf node address: 0x930000
 		Addr 0x930000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x931000
-		Addr 0x931000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x932000
-		Addr 0x932000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x933000
-		Addr 0x933000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
+Pages free: [259765/262144] | 99.092483%
+[DEBUG 7.435617s] New child process memprofile: 
+Profiling memory starting from L0 '0xFFFF800000943000'
 	lv 3: Leaf node address: 0x934000
 		Addr 0x934000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x935000
-		Addr 0x935000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x936000
-		Addr 0x936000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
 	lv 3: Leaf node address: 0x937000
 		Addr 0x937000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
 	lv 3: Leaf node address: 0x938000
 		Addr 0x938000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
 	lv 3: Leaf node address: 0x939000
 		Addr 0x939000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x91E000
-		Addr 0x91E000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
 	lv 3: Leaf node address: 0x93A000
 		Addr 0x93A000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-Pages free: [259771/262144] | 99.094772%
-[DEBUG 10.253717s] EL0 fault @ 0x7FFFFF9C0 (idx0=0 idx1=31 idx2=511 idx3=511)
-[DEBUG 10.260642s] VMAs found for process: 
-[INFO 10.264593s] 	[0x7FFFFE000, 0x800000000] -> true
-[INFO 10.269423s] 	[0x421000, 0x422000] -> false
-[DEBUG 10.273814s] L2 entry: type=1 (1=table, 3=block) value=0x943003
-[DEBUG 10.280047s] COW recognized at L3[511], PTE=0xE000000093AFCB
-[DEBUG 10.286055s] EL0 fault @ 0x7FFFFF9C0 (idx0=0 idx1=31 idx2=511 idx3=511)
-[DEBUG 10.292953s] VMAs found for process: 
-[INFO 10.296905s] 	[0x7FFFFE000, 0x800000000] -> true
-[INFO 10.301734s] 	[0x421000, 0x422000] -> false
-[DEBUG 10.306126s] L2 entry: type=1 (1=table, 3=block) value=0x943003
-[DEBUG 10.312359s] COW recognized at L3[511], PTE=0xE0000000945FCB
-[DEBUG 10.318368s] Trying to coalesce pfn 0x945 of order 0 with buddy_pfn 0x944
-[DEBUG 10.325446s] Syscall Number: 96
-[DEBUG 10.328867s] EL0 fault @ 0x420D98 (idx0=0 idx1=0 idx2=2 idx3=32)
-[DEBUG 10.335187s] VMAs found for process: 
-[INFO 10.339139s] 	[0x7FFFFE000, 0x800000000] -> false
-[INFO 10.344056s] 	[0x421000, 0x422000] -> false
-[DEBUG 10.348448s] L2 entry: type=1 (1=table, 3=block) value=0x940003
-[DEBUG 10.354680s] COW recognized at L3[32], PTE=0xE0000000939FCB
-[DEBUG 10.360606s] Syscall Number: 135
-[DEBUG 10.364078s] Syscall Number: 135
-[DEBUG 10.367590s] EL0 fault @ 0x7FFFFFAF0 (idx0=0 idx1=31 idx2=511 idx3=511)
-[DEBUG 10.374524s] VMAs found for process: 
-[INFO 10.378476s] 	[0x7FFFFE000, 0x800000000] -> true
-[INFO 10.383304s] 	[0x421000, 0x422000] -> false
-[DEBUG 10.387696s] L2 entry: type=1 (1=table, 3=block) value=0x93C003
-[DEBUG 10.393928s] COW recognized at L3[511], PTE=0xE000000093AFCB
-[DEBUG 10.399933s] Trying to coalesce pfn 0x93A of order 0 with buddy_pfn 0x93B
-[DEBUG 10.407016s] Syscall Number: 95
-[INFO 10.410436s] Checking children for pid 3...
-[INFO 10.414826s] Child found: 3
-[DEBUG 10.417819s] EL0 fault @ 0x420D98 (idx0=0 idx1=0 idx2=2 idx3=32)
-[DEBUG 10.424133s] VMAs found for process: 
-[INFO 10.428084s] 	[0x7FFFFE000, 0x800000000] -> false
-[INFO 10.433001s] 	[0x421000, 0x422000] -> false
-[DEBUG 10.437393s] L2 entry: type=1 (1=table, 3=block) value=0x940003
-[DEBUG 10.443625s] COW recognized at L3[32], PTE=0xE0000000945FCB
-[DEBUG 10.449542s] Trying to coalesce pfn 0x945 of order 0 with buddy_pfn 0x944
-[DEBUG 10.456625s] Syscall Number: 135
-[DEBUG 10.460135s] Syscall Number: 135
-[DEBUG 10.463699s] Syscall Number: 66
-Attempting to open binary '/bin/ls'
-[DEBUG 10.470327s] Syscall Number: 221
-[INFO 10.473831s] Opening path '/bin/ls'
-[INFO 10.477567s] Looking up 'bin'...
-[INFO 10.492258s] Found inode number: 7340033
-[INFO 10.506905s] Looking up 'ls'...
-[INFO 10.520768s] Found inode number: 7340034
-[INFO 10.535416s] '/bin/ls' resolved successfully.
-[INFO 10.539210s] ARG 0: ls
-[INFO 10.541744s] ARG 1: hello_world
-[INFO 10.556412s] ELF Header:
-[INFO 10.558348s]   Type: 2
-[INFO 10.560894s]   Machine: 183
-[INFO 10.563879s]   Version: 1
-[INFO 10.566689s]   Entry point: 0x4001E0
-[INFO 10.570465s]   Program header offset: 64
-[INFO 10.574592s]   Section header offset: 74080
-[INFO 10.578982s]   Flags: 0x0
-[INFO 10.581792s]   ELF header size: 64
-[INFO 10.585392s]   Program header entry size: 56
-[INFO 10.589870s]   Program header entry count: 5
-[INFO 10.594348s]   Section header entry size: 64
-[INFO 10.598825s]   Section header entry count: 24
-[INFO 10.603392s]   Section header string table index: 23
-[INFO 10.608681s] Program header 1:
-[INFO 10.611821s]   Type: 1
-[INFO 10.614367s]   Flags: 0x5
-[INFO 10.617177s]   Offset: 0
-[INFO 10.619899s]   Virtual address: 0x400000
-[INFO 10.647031s] Program header 2:
-[INFO 10.649494s]   Type: 1
-[INFO 10.652040s]   Flags: 0x6
-[INFO 10.654850s]   Offset: 65400
-[INFO 10.657923s]   Virtual address: 0x41FF78
-[DEBUG 10.662111s] Allocated buffer block at 0xFFFF800000950000
-[DEBUG 10.701667s] Trying to coalesce pfn 0x950 of order 0 with buddy_pfn 0x951
-[DEBUG 10.707995s] Coalescing pfn 0x950 with pfn 0x951
-[DEBUG 10.712913s] Trying to coalesce pfn 0x950 of order 1 with buddy_pfn 0x952
-[DEBUG 10.720024s] Coalescing pfn 0x950 with pfn 0x952
-[DEBUG 10.724943s] Trying to coalesce pfn 0x950 of order 2 with buddy_pfn 0x954
-[DEBUG 10.732053s] Coalescing pfn 0x950 with pfn 0x954
-[DEBUG 10.736972s] Trying to coalesce pfn 0x950 of order 3 with buddy_pfn 0x958
-[DEBUG 10.744082s] Coalescing pfn 0x950 with pfn 0x958
-[DEBUG 10.749002s] Trying to coalesce pfn 0x950 of order 4 with buddy_pfn 0x940
-[INFO 10.756131s] Program header 3:
-[INFO 10.759360s]   Type: 4
-[INFO 10.761906s]   Flags: 0x4
-[INFO 10.764716s]   Offset: 344
-[INFO 10.767613s]   Virtual address: 0x400158
-[INFO 10.771741s] Program header 4:
-[INFO 10.774989s]   Type: 1685382481
-[INFO 10.778326s]   Flags: 0x6
-[INFO 10.781135s]   Offset: 0
-[INFO 10.783857s]   Virtual address: 0x0
-[INFO 10.787545s] Program header 5:
-[INFO 10.790793s]   Type: 1685382482
-[INFO 10.794130s]   Flags: 0x4
-[INFO 10.796940s]   Offset: 65400
-[INFO 10.800013s]   Virtual address: 0x41FF78
-[DEBUG 10.804485s] Trying to coalesce pfn 0x93A of order 0 with buddy_pfn 0x93B
-[DEBUG 10.811451s] Trying to coalesce pfn 0x940 of order 0 with buddy_pfn 0x941
-[DEBUG 10.818573s] Trying to coalesce pfn 0x941 of order 0 with buddy_pfn 0x940
-[DEBUG 10.825477s] Coalescing pfn 0x941 with pfn 0x940
-[DEBUG 10.830395s] Trying to coalesce pfn 0x940 of order 1 with buddy_pfn 0x942
-[DEBUG 10.837936s] Trying to coalesce pfn 0x946 of order 0 with buddy_pfn 0x947
-[DEBUG 10.844621s] Trying to coalesce pfn 0x943 of order 0 with buddy_pfn 0x942
-[DEBUG 10.851734s] Trying to coalesce pfn 0x944 of order 0 with buddy_pfn 0x945
-[DEBUG 10.859039s] Trying to coalesce pfn 0x942 of order 0 with buddy_pfn 0x943
-[DEBUG 10.865954s] Coalescing pfn 0x942 with pfn 0x943
-[DEBUG 10.870873s] Trying to coalesce pfn 0x942 of order 1 with buddy_pfn 0x940
-[DEBUG 10.877984s] Coalescing pfn 0x942 with pfn 0x940
-[DEBUG 10.882902s] Trying to coalesce pfn 0x940 of order 2 with buddy_pfn 0x944
-[DEBUG 10.890222s] Trying to coalesce pfn 0x93D of order 0 with buddy_pfn 0x93C
-Profiling memory starting from L0 '0xFFFF800000948000'
-	lv 3: Leaf node address: 0x949000
-		Addr 0x949000: [.ref = 1, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 0]
-	lv 3: Leaf node address: 0x94D000
-		Addr 0x94D000: [.ref = 1, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 0]
-	lv 3: Leaf node address: 0x94E000
-		Addr 0x94E000: [.ref = 1, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 0]
-	lv 3: Leaf node address: 0x94F000
-		Addr 0x94F000: [.ref = 1, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 0]
-	lv 3: Leaf node address: 0x950000
-		Addr 0x950000: [.ref = 1, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 0]
+	lv 3: Leaf node address: 0x93B000
+		Addr 0x93B000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
+	lv 3: Leaf node address: 0x93C000
+		Addr 0x93C000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
+	lv 3: Leaf node address: 0x93D000
+		Addr 0x93D000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
+	lv 3: Leaf node address: 0x93E000
+		Addr 0x93E000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
+	lv 3: Leaf node address: 0x93F000
+		Addr 0x93F000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
+	lv 3: Leaf node address: 0x940000
+		Addr 0x940000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
+	lv 3: Leaf node address: 0x941000
+		Addr 0x941000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
+	lv 3: Leaf node address: 0x930000
+		Addr 0x930000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
 Pages free: [259765/262144] | 99.092483%
-[DEBUG 10.975314s] Syscall Number: 96
-[DEBUG 10.978738s] Syscall Number: 29
-[INFO 10.982149s] Handling IOCTL Request: fd=1, cmd=0x5413, arg=0x7FFFFFEA8
-[DEBUG 10.988910s] FD: 9564288, CMD: 0x5413, ARG: 0x7FFFFFEA8
-[DEBUG 10.994445s] Syscall Number: 66
-fakedir1
-fakedir2
-[DEBUG 10.999628s] Syscall Number: 66
-fakedir3
-[DEBUG 11.003933s] Syscall Number: 94
-[INFO 11.007349s] Current running process number: 3
-Profiling memory starting from L0 '0xFFFF800000948000'
-	lv 3: Leaf node address: 0x949000
-		Addr 0x949000: [.ref = 1, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 0]
-	lv 3: Leaf node address: 0x94D000
-		Addr 0x94D000: [.ref = 1, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 0]
-	lv 3: Leaf node address: 0x94E000
-		Addr 0x94E000: [.ref = 1, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 0]
-	lv 3: Leaf node address: 0x94F000
-		Addr 0x94F000: [.ref = 1, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 0]
-	lv 3: Leaf node address: 0x950000
-		Addr 0x950000: [.ref = 1, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 0]
-Pages free: [259765/262144] | 99.092483%
-[DEBUG 11.090185s] Trying to coalesce pfn 0x949 of order 0 with buddy_pfn 0x948
-[DEBUG 11.097292s] Trying to coalesce pfn 0x94D of order 0 with buddy_pfn 0x94C
-[DEBUG 11.104416s] Trying to coalesce pfn 0x94E of order 0 with buddy_pfn 0x94F
-[DEBUG 11.111516s] Trying to coalesce pfn 0x94F of order 0 with buddy_pfn 0x94E
-[DEBUG 11.118624s] Coalescing pfn 0x94F with pfn 0x94E
-[DEBUG 11.123542s] Trying to coalesce pfn 0x94E of order 1 with buddy_pfn 0x94C
-[DEBUG 11.130849s] Trying to coalesce pfn 0x94C of order 0 with buddy_pfn 0x94D
-[DEBUG 11.137765s] Coalescing pfn 0x94C with pfn 0x94D
-[DEBUG 11.142684s] Trying to coalesce pfn 0x94C of order 1 with buddy_pfn 0x94E
-[DEBUG 11.149794s] Coalescing pfn 0x94C with pfn 0x94E
-[DEBUG 11.154713s] Trying to coalesce pfn 0x94C of order 2 with buddy_pfn 0x948
-[DEBUG 11.162032s] Trying to coalesce pfn 0x94B of order 0 with buddy_pfn 0x94A
-[DEBUG 11.169365s] Trying to coalesce pfn 0x950 of order 0 with buddy_pfn 0x951
-[DEBUG 11.176051s] Trying to coalesce pfn 0x952 of order 0 with buddy_pfn 0x953
-[DEBUG 11.183160s] Coalescing pfn 0x952 with pfn 0x953
-[DEBUG 11.188078s] Trying to coalesce pfn 0x952 of order 1 with buddy_pfn 0x950
-[DEBUG 11.195193s] Trying to coalesce pfn 0x951 of order 0 with buddy_pfn 0x950
-[DEBUG 11.202301s] Coalescing pfn 0x951 with pfn 0x950
-[DEBUG 11.207219s] Trying to coalesce pfn 0x950 of order 1 with buddy_pfn 0x952
-[DEBUG 11.214330s] Coalescing pfn 0x950 with pfn 0x952
-[DEBUG 11.219249s] Trying to coalesce pfn 0x950 of order 2 with buddy_pfn 0x954
-[DEBUG 11.226359s] Coalescing pfn 0x950 with pfn 0x954
-[DEBUG 11.231278s] Trying to coalesce pfn 0x950 of order 3 with buddy_pfn 0x958
-[DEBUG 11.238388s] Coalescing pfn 0x950 with pfn 0x958
-[DEBUG 11.243308s] Trying to coalesce pfn 0x950 of order 4 with buddy_pfn 0x940
-[DEBUG 11.250615s] Trying to coalesce pfn 0x94A of order 0 with buddy_pfn 0x94B
-[DEBUG 11.257530s] Coalescing pfn 0x94A with pfn 0x94B
-[DEBUG 11.262449s] Trying to coalesce pfn 0x94A of order 1 with buddy_pfn 0x948
-[DEBUG 11.269768s] Trying to coalesce pfn 0x948 of order 0 with buddy_pfn 0x949
-[DEBUG 11.276671s] Coalescing pfn 0x948 with pfn 0x949
-[DEBUG 11.281590s] Trying to coalesce pfn 0x948 of order 1 with buddy_pfn 0x94A
-[DEBUG 11.288700s] Coalescing pfn 0x948 with pfn 0x94A
-[DEBUG 11.293619s] Trying to coalesce pfn 0x948 of order 2 with buddy_pfn 0x94C
-[DEBUG 11.300729s] Coalescing pfn 0x948 with pfn 0x94C
-[DEBUG 11.305649s] Trying to coalesce pfn 0x948 of order 3 with buddy_pfn 0x940
-Profiling memory starting from L0 '0xFFFF800000948000'
-	lv 3: Leaf node address: 0x949000
-		Addr 0x949000: [.ref = 0, .order = 0x948, .state = 0x0, .flags = 0x1, cow = 0]
-	lv 3: Leaf node address: 0x94D000
-		Addr 0x94D000: [.ref = 0, .order = 0x948, .state = 0x0, .flags = 0x1, cow = 0]
-	lv 3: Leaf node address: 0x94E000
-		Addr 0x94E000: [.ref = 0, .order = 0x948, .state = 0x0, .flags = 0x1, cow = 0]
-	lv 3: Leaf node address: 0x94F000
-		Addr 0x94F000: [.ref = 0, .order = 0x948, .state = 0x0, .flags = 0x1, cow = 0]
-	lv 3: Leaf node address: 0x950000
-		Addr 0x950000: [.ref = 0, .order = 0x4, .state = 0x0, .flags = 0x2, cow = 0]
-Pages free: [259776/262144] | 99.096679%
-[DEBUG 11.391633s] Trying to coalesce pfn 0x93E of order 1 with buddy_pfn 0x93C
-ls goodbye world
-[DEBUG 14.598742s] Syscall Number: 135
-[DEBUG 14.601540s] Syscall Number: 135
-[DEBUG 14.605054s] Syscall Number: 220
-[DEBUG 14.608743s] CLONE L3[0] marked COW, PTE=0xA000000092CFCB
-[DEBUG 14.614362s] CLONE L3[1] marked COW, PTE=0xA0000000930FCB
-[DEBUG 14.619978s] CLONE L3[2] marked COW, PTE=0xA0000000931FCB
-[DEBUG 14.625685s] CLONE L3[3] marked COW, PTE=0xA0000000932FCB
-[DEBUG 14.631392s] CLONE L3[4] marked COW, PTE=0xA0000000933FCB
-[DEBUG 14.637100s] CLONE L3[5] marked COW, PTE=0xA0000000934FCB
-[DEBUG 14.642807s] CLONE L3[6] marked COW, PTE=0xA0000000935FCB
-[DEBUG 14.648514s] CLONE L3[7] marked COW, PTE=0xA0000000936FCB
-[DEBUG 14.654221s] CLONE L3[8] marked COW, PTE=0xA0000000937FCB
-[DEBUG 14.659938s] CLONE L3[31] marked COW, PTE=0xE0000000938FCB
-[DEBUG 14.665724s] CLONE L3[32] marked COW, PTE=0xE0000000939FCB
-[DEBUG 14.671519s] CLONE L3[33] marked COW, PTE=0xE000000091EFCB
-[DEBUG 14.678321s] CLONE L3[511] marked COW, PTE=0xE0000000947FCB
-[DEBUG 14.684020s] Parent process memprofile: 
-Profiling memory starting from L0 '0xFFFF80000092B000'
-	lv 3: Leaf node address: 0x92C000
-		Addr 0x92C000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x930000
-		Addr 0x930000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x931000
-		Addr 0x931000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x932000
-		Addr 0x932000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x933000
-		Addr 0x933000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x934000
-		Addr 0x934000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x935000
-		Addr 0x935000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x936000
-		Addr 0x936000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x937000
-		Addr 0x937000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x938000
-		Addr 0x938000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x939000
-		Addr 0x939000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x91E000
-		Addr 0x91E000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x947000
-		Addr 0x947000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-Pages free: [259770/262144] | 99.094390%
-[DEBUG 14.847280s] New child process memprofile: 
-Profiling memory starting from L0 '0xFFFF80000093D000'
-	lv 3: Leaf node address: 0x92C000
-		Addr 0x92C000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x930000
-		Addr 0x930000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x931000
-		Addr 0x931000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x932000
-		Addr 0x932000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x933000
-		Addr 0x933000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x934000
-		Addr 0x934000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x935000
-		Addr 0x935000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x936000
-		Addr 0x936000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x937000
-		Addr 0x937000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x938000
-		Addr 0x938000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x939000
-		Addr 0x939000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x91E000
-		Addr 0x91E000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x947000
-		Addr 0x947000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-Pages free: [259770/262144] | 99.094390%
-[DEBUG 15.011419s] EL0 fault @ 0x7FFFFF9C0 (idx0=0 idx1=31 idx2=511 idx3=511)
-[DEBUG 15.018344s] VMAs found for process: 
-[INFO 15.022296s] 	[0x7FFFFE000, 0x800000000] -> true
-[INFO 15.027125s] 	[0x421000, 0x422000] -> false
-[DEBUG 15.031516s] L2 entry: type=1 (1=table, 3=block) value=0x940003
-[DEBUG 15.037749s] COW recognized at L3[511], PTE=0xE0000000947FCB
-[DEBUG 15.043760s] EL0 fault @ 0x7FFFFF9C0 (idx0=0 idx1=31 idx2=511 idx3=511)
-[DEBUG 15.050656s] VMAs found for process: 
-[INFO 15.054607s] 	[0x7FFFFE000, 0x800000000] -> true
-[INFO 15.059436s] 	[0x421000, 0x422000] -> false
-[DEBUG 15.063828s] L2 entry: type=1 (1=table, 3=block) value=0x940003
-[DEBUG 15.070060s] COW recognized at L3[511], PTE=0xE0000000942FCB
-[DEBUG 15.076065s] Trying to coalesce pfn 0x942 of order 0 with buddy_pfn 0x943
-[DEBUG 15.083147s] Syscall Number: 96
-[DEBUG 15.086569s] EL0 fault @ 0x420608 (idx0=0 idx1=0 idx2=2 idx3=32)
-[DEBUG 15.092889s] VMAs found for process: 
-[INFO 15.096841s] 	[0x7FFFFE000, 0x800000000] -> false
-[INFO 15.101758s] 	[0x421000, 0x422000] -> false
-[DEBUG 15.106150s] L2 entry: type=1 (1=table, 3=block) value=0x944003
-[DEBUG 15.112382s] COW recognized at L3[32], PTE=0xE0000000939FCB
-[DEBUG 15.118308s] Syscall Number: 135
-[DEBUG 15.121780s] Syscall Number: 135
-[DEBUG 15.125292s] EL0 fault @ 0x7FFFFFAF0 (idx0=0 idx1=31 idx2=511 idx3=511)
-[DEBUG 15.132226s] VMAs found for process: 
-[INFO 15.136178s] 	[0x7FFFFE000, 0x800000000] -> true
-[INFO 15.141006s] 	[0x421000, 0x422000] -> false
-[DEBUG 15.145398s] L2 entry: type=1 (1=table, 3=block) value=0x93C003
-[DEBUG 15.151630s] COW recognized at L3[511], PTE=0xE0000000947FCB
-[DEBUG 15.157650s] Trying to coalesce pfn 0x947 of order 0 with buddy_pfn 0x946
-[DEBUG 15.164717s] Syscall Number: 95
-[INFO 15.168139s] Checking children for pid 4...
-[INFO 15.172528s] Child found: 4
-[DEBUG 15.175521s] EL0 fault @ 0x420608 (idx0=0 idx1=0 idx2=2 idx3=32)
-[DEBUG 15.181835s] VMAs found for process: 
-[INFO 15.185786s] 	[0x7FFFFE000, 0x800000000] -> false
-[INFO 15.190704s] 	[0x421000, 0x422000] -> false
-[DEBUG 15.195095s] L2 entry: type=1 (1=table, 3=block) value=0x944003
-[DEBUG 15.201328s] COW recognized at L3[32], PTE=0xE0000000942FCB
-[DEBUG 15.207244s] Trying to coalesce pfn 0x942 of order 0 with buddy_pfn 0x943
-[DEBUG 15.214327s] Syscall Number: 135
-[DEBUG 15.217837s] Syscall Number: 135
-[DEBUG 15.221404s] Syscall Number: 66
+[DEBUG 7.594860s] EL0 fault @ 0x7FFFFF9A0 (idx0=0 idx1=31 idx2=511 idx3=511)
+[DEBUG 7.601693s] VMAs found for process: 
+[INFO 7.605556s] 	[0x7FFE00000, 0x800000000] -> true
+[INFO 7.610297s] 	[0x421000, 0x422000] -> false
+[DEBUG 7.614602s] L2 entry: type=1 (1=table, 3=block) value=0x949003
+[DEBUG 7.620746s] COW recognized at L3[511], PTE=0xE0000000930FCB
+[DEBUG 7.626666s] EL0 fault @ 0x7FFFFF9A0 (idx0=0 idx1=31 idx2=511 idx3=511)
+[DEBUG 7.633478s] VMAs found for process: 
+[INFO 7.637341s] 	[0x7FFE00000, 0x800000000] -> true
+[INFO 7.642083s] 	[0x421000, 0x422000] -> false
+[DEBUG 7.646387s] L2 entry: type=1 (1=table, 3=block) value=0x949003
+[DEBUG 7.652531s] COW recognized at L3[511], PTE=0xE000000094BFCB
+[DEBUG 7.658456s] Trying to coalesce pfn 0x94B of order 0 with buddy_pfn 0x94A
+[DEBUG 7.665442s] Syscall Number: 96
+[DEBUG 7.668776s] EL0 fault @ 0x420D98 (idx0=0 idx1=0 idx2=2 idx3=32)
+[DEBUG 7.675009s] VMAs found for process: 
+[INFO 7.678873s] 	[0x7FFE00000, 0x800000000] -> false
+[INFO 7.683702s] 	[0x421000, 0x422000] -> false
+[DEBUG 7.688006s] L2 entry: type=1 (1=table, 3=block) value=0x946003
+[DEBUG 7.694150s] COW recognized at L3[32], PTE=0xE0000000940FCB
+[DEBUG 7.699994s] Syscall Number: 135
+[DEBUG 7.703373s] Syscall Number: 135
+[DEBUG 7.706797s] EL0 fault @ 0x7FFFFFAD0 (idx0=0 idx1=31 idx2=511 idx3=511)
+[DEBUG 7.713643s] VMAs found for process: 
+[INFO 7.717506s] 	[0x7FFE00000, 0x800000000] -> true
+[INFO 7.722248s] 	[0x421000, 0x422000] -> false
+[DEBUG 7.726552s] L2 entry: type=1 (1=table, 3=block) value=0x933003
+[DEBUG 7.732696s] COW recognized at L3[511], PTE=0xE0000000930FCB
+[DEBUG 7.738613s] Trying to coalesce pfn 0x930 of order 0 with buddy_pfn 0x931
+[DEBUG 7.745608s] Syscall Number: 95
+[INFO 7.748941s] Checking children for pid 3...
+[INFO 7.753242s] Child found: 3
+[DEBUG 7.756151s] EL0 fault @ 0x420D98 (idx0=0 idx1=0 idx2=2 idx3=32)
+[DEBUG 7.762374s] VMAs found for process: 
+[INFO 7.766237s] 	[0x7FFE00000, 0x800000000] -> false
+[INFO 7.771067s] 	[0x421000, 0x422000] -> false
+[DEBUG 7.775371s] L2 entry: type=1 (1=table, 3=block) value=0x946003
+[DEBUG 7.781516s] COW recognized at L3[32], PTE=0xE000000094BFCB
+[DEBUG 7.787344s] Trying to coalesce pfn 0x94B of order 0 with buddy_pfn 0x94A
+[DEBUG 7.794340s] Syscall Number: 135
+[DEBUG 7.797762s] Syscall Number: 135
+[DEBUG 7.801228s] Syscall Number: 66
 Attempting to open binary '/bin/ls'
-[DEBUG 15.228029s] Syscall Number: 221
-[INFO 15.231532s] Opening path '/bin/ls'
-[INFO 15.235272s] Looking up 'bin'...
-[INFO 15.249961s] Found inode number: 7340033
-[INFO 15.264606s] Looking up 'ls'...
-[INFO 15.278467s] Found inode number: 7340034
-[INFO 15.293115s] '/bin/ls' resolved successfully.
-[INFO 15.296913s] ARG 0: ls
-[INFO 15.299444s] ARG 1: goodbye
-[INFO 15.302430s] ARG 2: world
-[INFO 15.316567s] ELF Header:
-[INFO 15.318504s]   Type: 2
-[INFO 15.321051s]   Machine: 183
-[INFO 15.324036s]   Version: 1
-[INFO 15.326845s]   Entry point: 0x4001E0
-[INFO 15.330621s]   Program header offset: 64
-[INFO 15.334748s]   Section header offset: 74080
-[INFO 15.339138s]   Flags: 0x0
-[INFO 15.341948s]   ELF header size: 64
-[INFO 15.345548s]   Program header entry size: 56
-[INFO 15.350026s]   Program header entry count: 5
-[INFO 15.354504s]   Section header entry size: 64
-[INFO 15.358982s]   Section header entry count: 24
-[INFO 15.363548s]   Section header string table index: 23
-[INFO 15.368821s] Program header 1:
-[INFO 15.371977s]   Type: 1
-[INFO 15.374523s]   Flags: 0x5
-[INFO 15.377333s]   Offset: 0
-[INFO 15.380055s]   Virtual address: 0x400000
-[INFO 15.407191s] Program header 2:
-[INFO 15.409655s]   Type: 1
-[INFO 15.412201s]   Flags: 0x6
-[INFO 15.415011s]   Offset: 65400
-[INFO 15.418083s]   Virtual address: 0x41FF78
-[DEBUG 15.422267s] Allocated buffer block at 0xFFFF800000951000
-[DEBUG 15.461825s] Trying to coalesce pfn 0x951 of order 0 with buddy_pfn 0x950
-[INFO 15.468171s] Program header 3:
-[INFO 15.471400s]   Type: 4
-[INFO 15.473947s]   Flags: 0x4
-[INFO 15.476756s]   Offset: 344
-[INFO 15.479654s]   Virtual address: 0x400158
-[INFO 15.483781s] Program header 4:
-[INFO 15.487029s]   Type: 1685382481
-[INFO 15.490366s]   Flags: 0x6
-[INFO 15.493176s]   Offset: 0
-[INFO 15.495897s]   Virtual address: 0x0
-[INFO 15.499586s] Program header 5:
-[INFO 15.502834s]   Type: 1685382482
-[INFO 15.506172s]   Flags: 0x4
-[INFO 15.508980s]   Offset: 65400
-[INFO 15.512053s]   Virtual address: 0x41FF78
-[DEBUG 15.516507s] Trying to coalesce pfn 0x947 of order 0 with buddy_pfn 0x946
-[DEBUG 15.523491s] Trying to coalesce pfn 0x944 of order 0 with buddy_pfn 0x945
-[DEBUG 15.530613s] Trying to coalesce pfn 0x946 of order 0 with buddy_pfn 0x947
-[DEBUG 15.537518s] Coalescing pfn 0x946 with pfn 0x947
-[DEBUG 15.542436s] Trying to coalesce pfn 0x946 of order 1 with buddy_pfn 0x944
-[DEBUG 15.549977s] Trying to coalesce pfn 0x943 of order 0 with buddy_pfn 0x942
-[DEBUG 15.556662s] Trying to coalesce pfn 0x940 of order 0 with buddy_pfn 0x941
-[DEBUG 15.563775s] Trying to coalesce pfn 0x941 of order 0 with buddy_pfn 0x940
-[DEBUG 15.570883s] Coalescing pfn 0x941 with pfn 0x940
-[DEBUG 15.575801s] Trying to coalesce pfn 0x940 of order 1 with buddy_pfn 0x942
-[DEBUG 15.583109s] Trying to coalesce pfn 0x93A of order 0 with buddy_pfn 0x93B
-[DEBUG 15.590233s] Trying to coalesce pfn 0x93D of order 0 with buddy_pfn 0x93C
-Profiling memory starting from L0 '0xFFFF800000949000'
-	lv 3: Leaf node address: 0x94A000
-		Addr 0x94A000: [.ref = 1, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 0]
-	lv 3: Leaf node address: 0x94E000
-		Addr 0x94E000: [.ref = 1, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 0]
-	lv 3: Leaf node address: 0x94F000
-		Addr 0x94F000: [.ref = 1, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 0]
-	lv 3: Leaf node address: 0x950000
-		Addr 0x950000: [.ref = 1, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 0]
-	lv 3: Leaf node address: 0x951000
-		Addr 0x951000: [.ref = 1, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 0]
-Pages free: [259764/262144] | 99.092102%
-[DEBUG 15.675323s] Syscall Number: 96
-[DEBUG 15.678747s] Syscall Number: 29
-[INFO 15.682160s] Handling IOCTL Request: fd=1, cmd=0x5413, arg=0x7FFFFFEA8
-[DEBUG 15.688921s] FD: 9564288, CMD: 0x5413, ARG: 0x7FFFFFEA8
-[DEBUG 15.694455s] Syscall Number: 66
-fakedir1
-fakedir2
-[DEBUG 15.699637s] Syscall Number: 66
-fakedir3
-[DEBUG 15.703942s] Syscall Number: 94
-[INFO 15.707360s] Current running process number: 4
-Profiling memory starting from L0 '0xFFFF800000949000'
-	lv 3: Leaf node address: 0x94A000
-		Addr 0x94A000: [.ref = 1, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 0]
-	lv 3: Leaf node address: 0x94E000
-		Addr 0x94E000: [.ref = 1, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 0]
-	lv 3: Leaf node address: 0x94F000
-		Addr 0x94F000: [.ref = 1, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 0]
-	lv 3: Leaf node address: 0x950000
-		Addr 0x950000: [.ref = 1, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 0]
-	lv 3: Leaf node address: 0x951000
-		Addr 0x951000: [.ref = 1, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 0]
-Pages free: [259764/262144] | 99.092102%
-[DEBUG 15.790193s] Trying to coalesce pfn 0x94A of order 0 with buddy_pfn 0x94B
-[DEBUG 15.797300s] Trying to coalesce pfn 0x94E of order 0 with buddy_pfn 0x94F
-[DEBUG 15.804424s] Trying to coalesce pfn 0x94F of order 0 with buddy_pfn 0x94E
-[DEBUG 15.811520s] Coalescing pfn 0x94F with pfn 0x94E
-[DEBUG 15.816439s] Trying to coalesce pfn 0x94E of order 1 with buddy_pfn 0x94C
-[DEBUG 15.823553s] Trying to coalesce pfn 0x950 of order 0 with buddy_pfn 0x951
-[DEBUG 15.830857s] Trying to coalesce pfn 0x94D of order 0 with buddy_pfn 0x94C
-[DEBUG 15.837982s] Trying to coalesce pfn 0x94C of order 0 with buddy_pfn 0x94D
-[DEBUG 15.844886s] Coalescing pfn 0x94C with pfn 0x94D
-[DEBUG 15.849804s] Trying to coalesce pfn 0x94C of order 1 with buddy_pfn 0x94E
-[DEBUG 15.856915s] Coalescing pfn 0x94C with pfn 0x94E
-[DEBUG 15.861833s] Trying to coalesce pfn 0x94C of order 2 with buddy_pfn 0x948
-[DEBUG 15.869374s] Trying to coalesce pfn 0x951 of order 0 with buddy_pfn 0x950
-[DEBUG 15.876056s] Coalescing pfn 0x951 with pfn 0x950
-[DEBUG 15.880974s] Trying to coalesce pfn 0x950 of order 1 with buddy_pfn 0x952
-[DEBUG 15.888089s] Trying to coalesce pfn 0x953 of order 0 with buddy_pfn 0x952
-[DEBUG 15.895201s] Trying to coalesce pfn 0x952 of order 0 with buddy_pfn 0x953
-[DEBUG 15.902310s] Coalescing pfn 0x952 with pfn 0x953
-[DEBUG 15.907228s] Trying to coalesce pfn 0x952 of order 1 with buddy_pfn 0x950
-[DEBUG 15.914339s] Coalescing pfn 0x952 with pfn 0x950
-[DEBUG 15.919257s] Trying to coalesce pfn 0x950 of order 2 with buddy_pfn 0x954
-[DEBUG 15.926368s] Coalescing pfn 0x950 with pfn 0x954
-[DEBUG 15.931287s] Trying to coalesce pfn 0x950 of order 3 with buddy_pfn 0x958
-[DEBUG 15.938397s] Coalescing pfn 0x950 with pfn 0x958
-[DEBUG 15.943316s] Trying to coalesce pfn 0x950 of order 4 with buddy_pfn 0x940
-[DEBUG 15.950623s] Trying to coalesce pfn 0x94B of order 0 with buddy_pfn 0x94A
-[DEBUG 15.957538s] Coalescing pfn 0x94B with pfn 0x94A
-[DEBUG 15.962456s] Trying to coalesce pfn 0x94A of order 1 with buddy_pfn 0x948
-[DEBUG 15.969776s] Trying to coalesce pfn 0x949 of order 0 with buddy_pfn 0x948
-Profiling memory starting from L0 '0xFFFF800000949000'
-	lv 3: Leaf node address: 0x94A000
-		Addr 0x94A000: [.ref = 0, .order = 0x1, .state = 0x0, .flags = 0x2, cow = 0]
-	lv 3: Leaf node address: 0x94E000
-		Addr 0x94E000: [.ref = 0, .order = 0x94C, .state = 0x0, .flags = 0x1, cow = 0]
-	lv 3: Leaf node address: 0x94F000
-		Addr 0x94F000: [.ref = 0, .order = 0x94C, .state = 0x0, .flags = 0x1, cow = 0]
-	lv 3: Leaf node address: 0x950000
-		Addr 0x950000: [.ref = 0, .order = 0x4, .state = 0x0, .flags = 0x2, cow = 0]
-	lv 3: Leaf node address: 0x951000
-		Addr 0x951000: [.ref = 0, .order = 0x950, .state = 0x0, .flags = 0x1, cow = 0]
-Pages free: [259775/262144] | 99.096298%
-[DEBUG 16.055380s] Trying to coalesce pfn 0x93E of order 1 with buddy_pfn 0x93C
-cd .
-[DEBUG 20.206635s] Syscall Number: 135
-[DEBUG 20.209434s] Syscall Number: 135
-[DEBUG 20.212945s] Syscall Number: 220
-[DEBUG 20.216643s] CLONE L3[0] marked COW, PTE=0xA000000092CFCB
-[DEBUG 20.222256s] CLONE L3[1] marked COW, PTE=0xA0000000930FCB
-[DEBUG 20.227871s] CLONE L3[2] marked COW, PTE=0xA0000000931FCB
-[DEBUG 20.233578s] CLONE L3[3] marked COW, PTE=0xA0000000932FCB
-[DEBUG 20.239286s] CLONE L3[4] marked COW, PTE=0xA0000000933FCB
-[DEBUG 20.244993s] CLONE L3[5] marked COW, PTE=0xA0000000934FCB
-[DEBUG 20.250700s] CLONE L3[6] marked COW, PTE=0xA0000000935FCB
-[DEBUG 20.256407s] CLONE L3[7] marked COW, PTE=0xA0000000936FCB
-[DEBUG 20.262114s] CLONE L3[8] marked COW, PTE=0xA0000000937FCB
-[DEBUG 20.267831s] CLONE L3[31] marked COW, PTE=0xE0000000938FCB
-[DEBUG 20.273617s] CLONE L3[32] marked COW, PTE=0xE0000000939FCB
-[DEBUG 20.279412s] CLONE L3[33] marked COW, PTE=0xE000000091EFCB
-[DEBUG 20.286213s] CLONE L3[511] marked COW, PTE=0xE0000000948FCB
-[DEBUG 20.291905s] Parent process memprofile: 
-Profiling memory starting from L0 '0xFFFF80000092B000'
-	lv 3: Leaf node address: 0x92C000
-		Addr 0x92C000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x930000
-		Addr 0x930000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x931000
-		Addr 0x931000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x932000
-		Addr 0x932000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x933000
-		Addr 0x933000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
+[DEBUG 7.807777s] Syscall Number: 221
+[INFO 7.811193s] Opening path '/bin/ls'
+[INFO 7.814841s] Looking up 'bin'...
+[INFO 7.829442s] Found inode number: 7340033
+[INFO 7.843995s] Looking up 'ls'...
+[INFO 7.857765s] Found inode number: 7340034
+[INFO 7.872321s] '/bin/ls' resolved successfully.
+[INFO 7.887440s] ELF Header:
+[INFO 7.889289s]   Type: 2
+[INFO 7.891748s]   Machine: 183
+[INFO 7.894645s]   Version: 1
+[INFO 7.897367s]   Entry point: 0x400290
+[INFO 7.901056s]   Program header offset: 64
+[INFO 7.905094s]   Section header offset: 126272
+[INFO 7.909484s]   Flags: 0x0
+[INFO 7.912206s]   ELF header size: 64
+[INFO 7.915719s]   Program header entry size: 56
+[INFO 7.920108s]   Program header entry count: 5
+[INFO 7.924499s]   Section header entry size: 64
+[INFO 7.928889s]   Section header entry count: 25
+[INFO 7.933367s]   Section header string table index: 24
+[INFO 7.938659s] ARG 0: ls
+[INFO 7.940919s] ARG 1: /
+[INFO 7.943299s] Program header 1:
+[INFO 7.946450s]   Type: 1
+[INFO 7.948908s]   Flags: 0x5
+[INFO 7.951630s]   Offset: 0
+[INFO 7.954264s]   Virtual address: 0x400000
+[INFO 8.038105s] Program header 2:
+[INFO 8.040480s]   Type: 1
+[INFO 8.042939s]   Flags: 0x6
+[INFO 8.045661s]   Offset: 65400
+[INFO 8.048646s]   Virtual address: 0x41FF78
+[DEBUG 8.052770s] Allocated buffer block at 0xFFFF80000095E000
+[DEBUG 8.092198s] Trying to coalesce pfn 0x95E of order 0 with buddy_pfn 0x95F
+[DEBUG 8.098439s] Coalescing pfn 0x95E with pfn 0x95F
+[DEBUG 8.103269s] Trying to coalesce pfn 0x95E of order 1 with buddy_pfn 0x95C
+[INFO 8.110311s] Program header 3:
+[INFO 8.113452s]   Type: 4
+[INFO 8.115911s]   Flags: 0x4
+[INFO 8.118632s]   Offset: 344
+[INFO 8.121442s]   Virtual address: 0x400158
+[INFO 8.125481s] Program header 4:
+[INFO 8.128642s]   Type: 1685382481
+[INFO 8.131891s]   Flags: 0x6
+[INFO 8.134612s]   Offset: 0
+[INFO 8.137247s]   Virtual address: 0x0
+[INFO 8.140847s] Program header 5:
+[INFO 8.144008s]   Type: 1685382482
+[INFO 8.147256s]   Flags: 0x4
+[INFO 8.149978s]   Offset: 65400
+[INFO 8.152964s]   Virtual address: 0x41FF78
+[DEBUG 8.157017s] Syscall Number: 96
+[DEBUG 8.160375s] Syscall Number: 29
+[INFO 8.163676s] Handling IOCTL Request: fd=1, cmd=0x5413, arg=0x7FFFFFB88
+[DEBUG 8.170351s] FD: 9539904, CMD: 0x5413, ARG: 0x7FFFFFB88
+[DEBUG 8.175795s] Syscall Number: 66
+Argc: 2
+[DEBUG 8.179970s] Syscall Number: 66
+arg0: ls
+[DEBUG 8.184178s] Syscall Number: 66
+arg1: /
+[DEBUG 8.188268s] Syscall Number: 56
+[INFO 8.191601s] Opening path '/'
+[INFO 8.194724s] '/' resolved successfully.
+[DEBUG 8.198668s] Syscall Number: 25
+[DEBUG 8.201963s] Syscall Number: 214
+[INFO 8.205384s] Heap VMA not initialized.
+[DEBUG 8.209268s] Syscall Number: 214
+[INFO 8.212672s] Found heap VMA with [0x421000, 0x421000]
+[DEBUG 8.217857s] EL0 fault @ 0x421000 (idx0=0 idx1=0 idx2=2 idx3=33)
+[DEBUG 8.224085s] VMAs found for process: 
+[INFO 8.227949s] 	[0x7FFE00000, 0x800000000] -> false
+[INFO 8.232778s] 	[0x421000, 0x422000] -> true
+[DEBUG 8.236995s] L2 entry: type=1 (1=table, 3=block) value=0x955003
+[DEBUG 8.243139s] Page not marked for COW.
+[DEBUG 8.247089s] Syscall Number: 66
+dir: 0x421000
+[DEBUG 8.251661s] Syscall Number: 61
+[INFO 8.254993s] sys_getdents() on fd 4
+[INFO 8.258593s] file pointer: 0xFFFF800000919480
+[DEBUG 8.274435s] Syscall Number: 66
+.
+[DEBUG 8.277259s] Syscall Number: 66
+..
+[DEBUG 8.280949s] Syscall Number: 66
+lost+found
+[DEBUG 8.285337s] Syscall Number: 66
+bin
+[DEBUG 8.289113s] Syscall Number: 66
+sbin
+[DEBUG 8.292976s] Syscall Number: 66
+etc
+[DEBUG 8.296751s] Syscall Number: 66
+dev
+[DEBUG 8.300527s] Syscall Number: 66
+proc
+[DEBUG 8.304390s] Syscall Number: 66
+sys
+[DEBUG 8.308166s] Syscall Number: 66
+tmp
+[DEBUG 8.311941s] Syscall Number: 66
+usr
+[DEBUG 8.315716s] Syscall Number: 66
+lib
+[DEBUG 8.319494s] Syscall Number: 66
+test.txt
+[DEBUG 8.323709s] Syscall Number: 66
+.DS_Store
+[DEBUG 8.328012s] Syscall Number: 66
+._.DS_Store
+[DEBUG 8.332482s] Syscall Number: 61
+[INFO 8.335815s] sys_getdents() on fd 4
+[INFO 8.339416s] file pointer: 0xFFFF800000919480
+[DEBUG 8.343903s] Syscall Number: 94
+[INFO 8.347230s] Current running process number: 3
+[DEBUG 8.351805s] Trying to coalesce pfn 0x942 of order 0 with buddy_pfn 0x943
+[ERROR 8.358846s] Could not find pid '3' to profile.
+Pages free: [259745/262144] | 99.084854%
+[DEBUG 8.380828s] Trying to coalesce pfn 0x953 of order 0 with buddy_pfn 0x952
+[DEBUG 8.387848s] Trying to coalesce pfn 0x956 of order 0 with buddy_pfn 0x957
+[DEBUG 8.394872s] Trying to coalesce pfn 0x957 of order 0 with buddy_pfn 0x956
+[DEBUG 8.401892s] Coalescing pfn 0x957 with pfn 0x956
+[DEBUG 8.406723s] Trying to coalesce pfn 0x956 of order 1 with buddy_pfn 0x954
+[DEBUG 8.413750s] Trying to coalesce pfn 0x958 of order 0 with buddy_pfn 0x959
+[DEBUG 8.420774s] Trying to coalesce pfn 0x959 of order 0 with buddy_pfn 0x958
+[DEBUG 8.427794s] Coalescing pfn 0x959 with pfn 0x958
+[DEBUG 8.432625s] Trying to coalesce pfn 0x958 of order 1 with buddy_pfn 0x95A
+[DEBUG 8.439652s] Trying to coalesce pfn 0x95A of order 0 with buddy_pfn 0x95B
+[DEBUG 8.446676s] Trying to coalesce pfn 0x95B of order 0 with buddy_pfn 0x95A
+[DEBUG 8.453696s] Coalescing pfn 0x95B with pfn 0x95A
+[DEBUG 8.458527s] Trying to coalesce pfn 0x95A of order 1 with buddy_pfn 0x958
+[DEBUG 8.465550s] Coalescing pfn 0x95A with pfn 0x958
+[DEBUG 8.470381s] Trying to coalesce pfn 0x958 of order 2 with buddy_pfn 0x95C
+[DEBUG 8.477419s] Trying to coalesce pfn 0x95C of order 0 with buddy_pfn 0x95D
+[DEBUG 8.484432s] Trying to coalesce pfn 0x95D of order 0 with buddy_pfn 0x95C
+[DEBUG 8.491452s] Coalescing pfn 0x95D with pfn 0x95C
+[DEBUG 8.496283s] Trying to coalesce pfn 0x95C of order 1 with buddy_pfn 0x95E
+[DEBUG 8.503310s] Trying to coalesce pfn 0x95E of order 0 with buddy_pfn 0x95F
+[DEBUG 8.510532s] Trying to coalesce pfn 0x955 of order 0 with buddy_pfn 0x954
+[DEBUG 8.517569s] Trying to coalesce pfn 0x954 of order 0 with buddy_pfn 0x955
+[DEBUG 8.524379s] Coalescing pfn 0x954 with pfn 0x955
+[DEBUG 8.529209s] Trying to coalesce pfn 0x954 of order 1 with buddy_pfn 0x956
+[DEBUG 8.536232s] Coalescing pfn 0x954 with pfn 0x956
+[DEBUG 8.541063s] Trying to coalesce pfn 0x954 of order 2 with buddy_pfn 0x950
+[DEBUG 8.548530s] Trying to coalesce pfn 0x94F of order 0 with buddy_pfn 0x94E
+[DEBUG 8.555114s] Trying to coalesce pfn 0x952 of order 0 with buddy_pfn 0x953
+[DEBUG 8.562135s] Coalescing pfn 0x952 with pfn 0x953
+[DEBUG 8.566965s] Trying to coalesce pfn 0x952 of order 1 with buddy_pfn 0x950
+[DEBUG 8.573992s] Trying to coalesce pfn 0x951 of order 0 with buddy_pfn 0x950
+[DEBUG 8.581215s] Trying to coalesce pfn 0x950 of order 0 with buddy_pfn 0x951
+[DEBUG 8.588036s] Coalescing pfn 0x950 with pfn 0x951
+[DEBUG 8.592867s] Trying to coalesce pfn 0x950 of order 1 with buddy_pfn 0x952
+[DEBUG 8.599890s] Coalescing pfn 0x950 with pfn 0x952
+[DEBUG 8.604721s] Trying to coalesce pfn 0x950 of order 2 with buddy_pfn 0x954
+[DEBUG 8.611744s] Coalescing pfn 0x950 with pfn 0x954
+[DEBUG 8.616574s] Trying to coalesce pfn 0x950 of order 3 with buddy_pfn 0x958
+[DEBUG 8.623813s] Trying to coalesce pfn 0x94B of order 0 with buddy_pfn 0x94A
+[ERROR 8.630624s] Could not find pid '3' to profile.
+Pages free: [259762/262144] | 99.091339%
+[DEBUG 8.652623s] Trying to coalesce pfn 0x944 of order 1 with buddy_pfn 0x946
+cat test.txt
+[DEBUG 11.772692s] Syscall Number: 135
+[DEBUG 11.775485s] Syscall Number: 135
+[DEBUG 11.778998s] Syscall Number: 220
+[DEBUG 11.782611s] CLONE L3[0] marked COW, PTE=0xA0000000934FCB
+[DEBUG 11.788257s] CLONE L3[1] marked COW, PTE=0xA0000000937FCB
+[DEBUG 11.793922s] CLONE L3[2] marked COW, PTE=0xA0000000938FCB
+[DEBUG 11.799630s] CLONE L3[3] marked COW, PTE=0xA0000000939FCB
+[DEBUG 11.805337s] CLONE L3[4] marked COW, PTE=0xA000000093AFCB
+[DEBUG 11.811044s] CLONE L3[5] marked COW, PTE=0xA000000093BFCB
+[DEBUG 11.816752s] CLONE L3[6] marked COW, PTE=0xA000000093CFCB
+[DEBUG 11.822459s] CLONE L3[7] marked COW, PTE=0xA000000093DFCB
+[DEBUG 11.828166s] CLONE L3[8] marked COW, PTE=0xA000000093EFCB
+[DEBUG 11.833882s] CLONE L3[31] marked COW, PTE=0xE000000093FFCB
+[DEBUG 11.839668s] CLONE L3[32] marked COW, PTE=0xE0000000940FCB
+[DEBUG 11.845464s] CLONE L3[33] marked COW, PTE=0xE0000000941FCB
+[DEBUG 11.852153s] CLONE L3[511] marked COW, PTE=0xE000000094DFCB
+[DEBUG 11.857826s] Parent process memprofile: 
+Profiling memory starting from L0 '0xFFFF80000092E000'
 	lv 3: Leaf node address: 0x934000
-		Addr 0x934000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x935000
-		Addr 0x935000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x936000
-		Addr 0x936000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
+		Addr 0x934000: [.ref = 3, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
 	lv 3: Leaf node address: 0x937000
-		Addr 0x937000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
+		Addr 0x937000: [.ref = 3, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
 	lv 3: Leaf node address: 0x938000
-		Addr 0x938000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
+		Addr 0x938000: [.ref = 3, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
 	lv 3: Leaf node address: 0x939000
-		Addr 0x939000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x91E000
-		Addr 0x91E000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x948000
-		Addr 0x948000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-Pages free: [259769/262144] | 99.094009%
-[DEBUG 20.455173s] New child process memprofile: 
-Profiling memory starting from L0 '0xFFFF800000949000'
-	lv 3: Leaf node address: 0x92C000
-		Addr 0x92C000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x930000
-		Addr 0x930000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x931000
-		Addr 0x931000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x932000
-		Addr 0x932000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x933000
-		Addr 0x933000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
+		Addr 0x939000: [.ref = 3, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
+	lv 3: Leaf node address: 0x93A000
+		Addr 0x93A000: [.ref = 3, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
+	lv 3: Leaf node address: 0x93B000
+		Addr 0x93B000: [.ref = 3, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
+	lv 3: Leaf node address: 0x93C000
+		Addr 0x93C000: [.ref = 3, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
+	lv 3: Leaf node address: 0x93D000
+		Addr 0x93D000: [.ref = 3, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
+	lv 3: Leaf node address: 0x93E000
+		Addr 0x93E000: [.ref = 3, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
+	lv 3: Leaf node address: 0x93F000
+		Addr 0x93F000: [.ref = 3, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
+	lv 3: Leaf node address: 0x940000
+		Addr 0x940000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
+	lv 3: Leaf node address: 0x941000
+		Addr 0x941000: [.ref = 3, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
+	lv 3: Leaf node address: 0x94D000
+		Addr 0x94D000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
+Pages free: [259755/262144] | 99.088668%
+[DEBUG 12.016307s] New child process memprofile: 
+Profiling memory starting from L0 '0xFFFF80000094F000'
 	lv 3: Leaf node address: 0x934000
-		Addr 0x934000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x935000
-		Addr 0x935000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x936000
-		Addr 0x936000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
+		Addr 0x934000: [.ref = 3, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
 	lv 3: Leaf node address: 0x937000
-		Addr 0x937000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
+		Addr 0x937000: [.ref = 3, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
 	lv 3: Leaf node address: 0x938000
-		Addr 0x938000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
+		Addr 0x938000: [.ref = 3, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
 	lv 3: Leaf node address: 0x939000
-		Addr 0x939000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x91E000
-		Addr 0x91E000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-	lv 3: Leaf node address: 0x948000
-		Addr 0x948000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
-Pages free: [259769/262144] | 99.094009%
-[DEBUG 20.619311s] EL0 fault @ 0x7FFFFF9C0 (idx0=0 idx1=31 idx2=511 idx3=511)
-[DEBUG 20.626236s] VMAs found for process: 
-[INFO 20.630188s] 	[0x7FFFFE000, 0x800000000] -> true
-[INFO 20.635017s] 	[0x421000, 0x422000] -> false
-[DEBUG 20.639408s] L2 entry: type=1 (1=table, 3=block) value=0x944003
-[DEBUG 20.645641s] COW recognized at L3[511], PTE=0xE0000000948FCB
-[DEBUG 20.651648s] EL0 fault @ 0x7FFFFF9C0 (idx0=0 idx1=31 idx2=511 idx3=511)
-[DEBUG 20.658547s] VMAs found for process: 
-[INFO 20.662499s] 	[0x7FFFFE000, 0x800000000] -> true
-[INFO 20.667328s] 	[0x421000, 0x422000] -> false
-[DEBUG 20.671720s] L2 entry: type=1 (1=table, 3=block) value=0x944003
-[DEBUG 20.677953s] COW recognized at L3[511], PTE=0xE000000094BFCB
-[DEBUG 20.683963s] Trying to coalesce pfn 0x94B of order 0 with buddy_pfn 0x94A
-[DEBUG 20.691039s] Syscall Number: 96
-[DEBUG 20.694461s] EL0 fault @ 0x420608 (idx0=0 idx1=0 idx2=2 idx3=32)
-[DEBUG 20.700781s] VMAs found for process: 
-[INFO 20.704733s] 	[0x7FFFFE000, 0x800000000] -> false
-[INFO 20.709650s] 	[0x421000, 0x422000] -> false
-[DEBUG 20.714041s] L2 entry: type=1 (1=table, 3=block) value=0x93D003
-[DEBUG 20.720274s] COW recognized at L3[32], PTE=0xE0000000939FCB
-[DEBUG 20.726200s] Syscall Number: 135
-[DEBUG 20.729672s] Syscall Number: 135
-[DEBUG 20.733184s] EL0 fault @ 0x7FFFFFAF0 (idx0=0 idx1=31 idx2=511 idx3=511)
-[DEBUG 20.740118s] VMAs found for process: 
-[INFO 20.744070s] 	[0x7FFFFE000, 0x800000000] -> true
-[INFO 20.748898s] 	[0x421000, 0x422000] -> false
-[DEBUG 20.753290s] L2 entry: type=1 (1=table, 3=block) value=0x93C003
-[DEBUG 20.759522s] COW recognized at L3[511], PTE=0xE0000000948FCB
-[DEBUG 20.765527s] Trying to coalesce pfn 0x948 of order 0 with buddy_pfn 0x949
-[DEBUG 20.772609s] Syscall Number: 95
-[INFO 20.776030s] Checking children for pid 5...
-[INFO 20.780420s] Child found: 5
-[DEBUG 20.783412s] EL0 fault @ 0x420608 (idx0=0 idx1=0 idx2=2 idx3=32)
-[DEBUG 20.789727s] VMAs found for process: 
-[INFO 20.793678s] 	[0x7FFFFE000, 0x800000000] -> false
-[INFO 20.798595s] 	[0x421000, 0x422000] -> false
-[DEBUG 20.802987s] L2 entry: type=1 (1=table, 3=block) value=0x93D003
-[DEBUG 20.809219s] COW recognized at L3[32], PTE=0xE000000094BFCB
-[DEBUG 20.815136s] Trying to coalesce pfn 0x94B of order 0 with buddy_pfn 0x94A
-[DEBUG 20.822219s] Syscall Number: 135
-[DEBUG 20.825729s] Syscall Number: 135
-[DEBUG 20.829291s] Syscall Number: 66
-Attempting to open binary '/bin/cd'
-[DEBUG 20.835921s] Syscall Number: 221
-[INFO 20.839425s] Opening path '/bin/cd'
-[INFO 20.843165s] Looking up 'bin'...
-[INFO 20.857852s] Found inode number: 7340033
-[INFO 20.872497s] Looking up 'cd'...
-[INFO 20.886369s] Found inode number: 7340037
-[INFO 20.901019s] '/bin/cd' resolved successfully.
-[INFO 20.904819s] ARG 0: cd
-[INFO 20.907347s] ARG 1: .
-[INFO 20.921134s] ELF Header:
-[INFO 20.923070s]   Type: 2
-[INFO 20.925617s]   Machine: 183
-[INFO 20.928602s]   Version: 1
-[INFO 20.931412s]   Entry point: 0x400240
-[INFO 20.935187s]   Program header offset: 64
-[INFO 20.939314s]   Section header offset: 123880
-[INFO 20.943792s]   Flags: 0x0
-[INFO 20.946602s]   ELF header size: 64
-[INFO 20.950202s]   Program header entry size: 56
-[INFO 20.954680s]   Program header entry count: 5
-[INFO 20.959158s]   Section header entry size: 64
-[INFO 20.963636s]   Section header entry count: 25
-[INFO 20.968201s]   Section header string table index: 24
-[INFO 20.973480s] Program header 1:
-[INFO 20.976631s]   Type: 1
-[INFO 20.979177s]   Flags: 0x5
-[INFO 20.981987s]   Offset: 0
-[INFO 20.984709s]   Virtual address: 0x400000
-[INFO 21.068734s] Program header 2:
-[INFO 21.071198s]   Type: 1
-[INFO 21.073744s]   Flags: 0x6
-[INFO 21.076554s]   Offset: 65400
-[INFO 21.079627s]   Virtual address: 0x41FF78
-[DEBUG 21.083794s] Allocated buffer block at 0xFFFF800000957000
-[DEBUG 21.123369s] Trying to coalesce pfn 0x957 of order 0 with buddy_pfn 0x956
-[INFO 21.129715s] Program header 3:
-[INFO 21.132945s]   Type: 4
-[INFO 21.135491s]   Flags: 0x4
-[INFO 21.138301s]   Offset: 344
-[INFO 21.141198s]   Virtual address: 0x400158
-[INFO 21.145326s] Program header 4:
-[INFO 21.148574s]   Type: 1685382481
-[INFO 21.151910s]   Flags: 0x6
-[INFO 21.154720s]   Offset: 0
-[INFO 21.157442s]   Virtual address: 0x0
-[INFO 21.161131s] Program header 5:
-[INFO 21.164379s]   Type: 1685382482
-[INFO 21.167715s]   Flags: 0x4
-[INFO 21.170525s]   Offset: 65400
-[INFO 21.173598s]   Virtual address: 0x41FF78
-[DEBUG 21.178066s] Trying to coalesce pfn 0x948 of order 0 with buddy_pfn 0x949
-[DEBUG 21.185036s] Trying to coalesce pfn 0x93D of order 0 with buddy_pfn 0x93C
-[DEBUG 21.192158s] Trying to coalesce pfn 0x93A of order 0 with buddy_pfn 0x93B
-[DEBUG 21.199492s] Trying to coalesce pfn 0x940 of order 0 with buddy_pfn 0x941
-[DEBUG 21.206178s] Trying to coalesce pfn 0x944 of order 0 with buddy_pfn 0x945
-[DEBUG 21.213290s] Trying to coalesce pfn 0x94A of order 0 with buddy_pfn 0x94B
-[DEBUG 21.220595s] Trying to coalesce pfn 0x943 of order 0 with buddy_pfn 0x942
-[DEBUG 21.227720s] Trying to coalesce pfn 0x949 of order 0 with buddy_pfn 0x948
-[DEBUG 21.234623s] Coalescing pfn 0x949 with pfn 0x948
-[DEBUG 21.239541s] Trying to coalesce pfn 0x948 of order 1 with buddy_pfn 0x94A
-Profiling memory starting from L0 '0xFFFF800000946000'
-	lv 3: Leaf node address: 0x947000
-		Addr 0x947000: [.ref = 1, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 0]
-	lv 3: Leaf node address: 0x94F000
-		Addr 0x94F000: [.ref = 1, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 0]
-	lv 3: Leaf node address: 0x950000
-		Addr 0x950000: [.ref = 1, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 0]
-	lv 3: Leaf node address: 0x951000
-		Addr 0x951000: [.ref = 1, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 0]
-	lv 3: Leaf node address: 0x952000
-		Addr 0x952000: [.ref = 1, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 0]
-	lv 3: Leaf node address: 0x953000
-		Addr 0x953000: [.ref = 1, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 0]
-	lv 3: Leaf node address: 0x954000
-		Addr 0x954000: [.ref = 1, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 0]
-	lv 3: Leaf node address: 0x955000
-		Addr 0x955000: [.ref = 1, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 0]
-	lv 3: Leaf node address: 0x956000
-		Addr 0x956000: [.ref = 1, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 0]
-	lv 3: Leaf node address: 0x957000
-		Addr 0x957000: [.ref = 1, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 0]
-Pages free: [259758/262144] | 99.089813%
-[DEBUG 21.375775s] Syscall Number: 96
-[DEBUG 21.379191s] Syscall Number: 49
-[INFO 21.393910s] Opening path '/'
-[INFO 21.396343s] '/' resolved successfully.
-[DEBUG 21.400354s] Syscall Number: 94
-[INFO 21.403749s] Current running process number: 5
-Profiling memory starting from L0 '0xFFFF800000946000'
-	lv 3: Leaf node address: 0x947000
-		Addr 0x947000: [.ref = 1, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 0]
-	lv 3: Leaf node address: 0x94F000
-		Addr 0x94F000: [.ref = 1, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 0]
-	lv 3: Leaf node address: 0x950000
-		Addr 0x950000: [.ref = 1, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 0]
-	lv 3: Leaf node address: 0x951000
-		Addr 0x951000: [.ref = 1, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 0]
-	lv 3: Leaf node address: 0x952000
-		Addr 0x952000: [.ref = 1, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 0]
-	lv 3: Leaf node address: 0x953000
-		Addr 0x953000: [.ref = 1, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 0]
-	lv 3: Leaf node address: 0x954000
-		Addr 0x954000: [.ref = 1, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 0]
-	lv 3: Leaf node address: 0x955000
-		Addr 0x955000: [.ref = 1, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 0]
-	lv 3: Leaf node address: 0x956000
-		Addr 0x956000: [.ref = 1, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 0]
-	lv 3: Leaf node address: 0x957000
-		Addr 0x957000: [.ref = 1, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 0]
-Pages free: [259758/262144] | 99.089813%
-[DEBUG 21.537513s] Trying to coalesce pfn 0x947 of order 0 with buddy_pfn 0x946
-[DEBUG 21.544622s] Trying to coalesce pfn 0x94F of order 0 with buddy_pfn 0x94E
-[DEBUG 21.551734s] Trying to coalesce pfn 0x950 of order 0 with buddy_pfn 0x951
-[DEBUG 21.558846s] Trying to coalesce pfn 0x951 of order 0 with buddy_pfn 0x950
-[DEBUG 21.565954s] Coalescing pfn 0x951 with pfn 0x950
-[DEBUG 21.570872s] Trying to coalesce pfn 0x950 of order 1 with buddy_pfn 0x952
-[DEBUG 21.577987s] Trying to coalesce pfn 0x952 of order 0 with buddy_pfn 0x953
-[DEBUG 21.585099s] Trying to coalesce pfn 0x953 of order 0 with buddy_pfn 0x952
-[DEBUG 21.592207s] Coalescing pfn 0x953 with pfn 0x952
-[DEBUG 21.597125s] Trying to coalesce pfn 0x952 of order 1 with buddy_pfn 0x950
-[DEBUG 21.604236s] Coalescing pfn 0x952 with pfn 0x950
-[DEBUG 21.609155s] Trying to coalesce pfn 0x950 of order 2 with buddy_pfn 0x954
-[DEBUG 21.616270s] Trying to coalesce pfn 0x954 of order 0 with buddy_pfn 0x955
-[DEBUG 21.623392s] Trying to coalesce pfn 0x955 of order 0 with buddy_pfn 0x954
-[DEBUG 21.630489s] Coalescing pfn 0x955 with pfn 0x954
-[DEBUG 21.635408s] Trying to coalesce pfn 0x954 of order 1 with buddy_pfn 0x956
-[DEBUG 21.642523s] Trying to coalesce pfn 0x956 of order 0 with buddy_pfn 0x957
-[DEBUG 21.649827s] Trying to coalesce pfn 0x94E of order 0 with buddy_pfn 0x94F
-[DEBUG 21.656743s] Coalescing pfn 0x94E with pfn 0x94F
-[DEBUG 21.661661s] Trying to coalesce pfn 0x94E of order 1 with buddy_pfn 0x94C
-[DEBUG 21.668981s] Trying to coalesce pfn 0x94D of order 0 with buddy_pfn 0x94C
-[DEBUG 21.676314s] Trying to coalesce pfn 0x957 of order 0 with buddy_pfn 0x956
-[DEBUG 21.682996s] Coalescing pfn 0x957 with pfn 0x956
-[DEBUG 21.687915s] Trying to coalesce pfn 0x956 of order 1 with buddy_pfn 0x954
-[DEBUG 21.695025s] Coalescing pfn 0x956 with pfn 0x954
-[DEBUG 21.699944s] Trying to coalesce pfn 0x954 of order 2 with buddy_pfn 0x950
-[DEBUG 21.707055s] Coalescing pfn 0x954 with pfn 0x950
-[DEBUG 21.711974s] Trying to coalesce pfn 0x950 of order 3 with buddy_pfn 0x958
-[DEBUG 21.719088s] Trying to coalesce pfn 0x959 of order 0 with buddy_pfn 0x958
-[DEBUG 21.726200s] Trying to coalesce pfn 0x958 of order 0 with buddy_pfn 0x959
-[DEBUG 21.733308s] Coalescing pfn 0x958 with pfn 0x959
-[DEBUG 21.738226s] Trying to coalesce pfn 0x958 of order 1 with buddy_pfn 0x95A
-[DEBUG 21.745337s] Coalescing pfn 0x958 with pfn 0x95A
-[DEBUG 21.750256s] Trying to coalesce pfn 0x958 of order 2 with buddy_pfn 0x95C
-[DEBUG 21.757366s] Coalescing pfn 0x958 with pfn 0x95C
-[DEBUG 21.762285s] Trying to coalesce pfn 0x958 of order 3 with buddy_pfn 0x950
-[DEBUG 21.769396s] Coalescing pfn 0x958 with pfn 0x950
-[DEBUG 21.774315s] Trying to coalesce pfn 0x950 of order 4 with buddy_pfn 0x940
-[DEBUG 21.781622s] Trying to coalesce pfn 0x94C of order 0 with buddy_pfn 0x94D
-[DEBUG 21.788537s] Coalescing pfn 0x94C with pfn 0x94D
-[DEBUG 21.793455s] Trying to coalesce pfn 0x94C of order 1 with buddy_pfn 0x94E
-[DEBUG 21.800566s] Coalescing pfn 0x94C with pfn 0x94E
-[DEBUG 21.805484s] Trying to coalesce pfn 0x94C of order 2 with buddy_pfn 0x948
-[DEBUG 21.812805s] Trying to coalesce pfn 0x946 of order 0 with buddy_pfn 0x947
-[DEBUG 21.819707s] Coalescing pfn 0x946 with pfn 0x947
-[DEBUG 21.824626s] Trying to coalesce pfn 0x946 of order 1 with buddy_pfn 0x944
-Profiling memory starting from L0 '0xFFFF800000946000'
-	lv 3: Leaf node address: 0x947000
-		Addr 0x947000: [.ref = 0, .order = 0x946, .state = 0x0, .flags = 0x1, cow = 0]
-	lv 3: Leaf node address: 0x94F000
-		Addr 0x94F000: [.ref = 0, .order = 0x94C, .state = 0x0, .flags = 0x1, cow = 0]
-	lv 3: Leaf node address: 0x950000
-		Addr 0x950000: [.ref = 0, .order = 0x4, .state = 0x0, .flags = 0x2, cow = 0]
-	lv 3: Leaf node address: 0x951000
-		Addr 0x951000: [.ref = 0, .order = 0x950, .state = 0x0, .flags = 0x1, cow = 0]
-	lv 3: Leaf node address: 0x952000
-		Addr 0x952000: [.ref = 0, .order = 0x950, .state = 0x0, .flags = 0x1, cow = 0]
-	lv 3: Leaf node address: 0x953000
-		Addr 0x953000: [.ref = 0, .order = 0x950, .state = 0x0, .flags = 0x1, cow = 0]
-	lv 3: Leaf node address: 0x954000
-		Addr 0x954000: [.ref = 0, .order = 0x950, .state = 0x0, .flags = 0x1, cow = 0]
-	lv 3: Leaf node address: 0x955000
-		Addr 0x955000: [.ref = 0, .order = 0x950, .state = 0x0, .flags = 0x1, cow = 0]
-	lv 3: Leaf node address: 0x956000
-		Addr 0x956000: [.ref = 0, .order = 0x950, .state = 0x0, .flags = 0x1, cow = 0]
-	lv 3: Leaf node address: 0x957000
-		Addr 0x957000: [.ref = 0, .order = 0x950, .state = 0x0, .flags = 0x1, cow = 0]
-Pages free: [259774/262144] | 99.095916%
-[DEBUG 21.962416s] Trying to coalesce pfn 0x93E of order 1 with buddy_pfn 0x93C
+		Addr 0x939000: [.ref = 3, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
+	lv 3: Leaf node address: 0x93A000
+		Addr 0x93A000: [.ref = 3, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
+	lv 3: Leaf node address: 0x93B000
+		Addr 0x93B000: [.ref = 3, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
+	lv 3: Leaf node address: 0x93C000
+		Addr 0x93C000: [.ref = 3, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
+	lv 3: Leaf node address: 0x93D000
+		Addr 0x93D000: [.ref = 3, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
+	lv 3: Leaf node address: 0x93E000
+		Addr 0x93E000: [.ref = 3, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
+	lv 3: Leaf node address: 0x93F000
+		Addr 0x93F000: [.ref = 3, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
+	lv 3: Leaf node address: 0x940000
+		Addr 0x940000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
+	lv 3: Leaf node address: 0x941000
+		Addr 0x941000: [.ref = 3, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
+	lv 3: Leaf node address: 0x94D000
+		Addr 0x94D000: [.ref = 2, .order = 0x0, .state = 0x1, .flags = 0x2, cow = 1]
+Pages free: [259755/262144] | 99.088668%
+[DEBUG 12.175638s] EL0 fault @ 0x7FFFFF9A0 (idx0=0 idx1=31 idx2=511 idx3=511)
+[DEBUG 12.182560s] VMAs found for process: 
+[INFO 12.186511s] 	[0x7FFE00000, 0x800000000] -> true
+[INFO 12.191340s] 	[0x421000, 0x422000] -> false
+[DEBUG 12.195732s] L2 entry: type=1 (1=table, 3=block) value=0x95D003
+[DEBUG 12.201965s] COW recognized at L3[511], PTE=0xE000000094DFCB
+[DEBUG 12.207971s] EL0 fault @ 0x7FFFFF9A0 (idx0=0 idx1=31 idx2=511 idx3=511)
+[DEBUG 12.214872s] VMAs found for process: 
+[INFO 12.218823s] 	[0x7FFE00000, 0x800000000] -> true
+[INFO 12.223652s] 	[0x421000, 0x422000] -> false
+[DEBUG 12.228044s] L2 entry: type=1 (1=table, 3=block) value=0x95D003
+[DEBUG 12.234276s] COW recognized at L3[511], PTE=0xE0000000959FCB
+[DEBUG 12.240285s] Trying to coalesce pfn 0x959 of order 0 with buddy_pfn 0x958
+[DEBUG 12.247363s] Syscall Number: 96
+[DEBUG 12.250785s] EL0 fault @ 0x420638 (idx0=0 idx1=0 idx2=2 idx3=32)
+[DEBUG 12.257105s] VMAs found for process: 
+[INFO 12.261057s] 	[0x7FFE00000, 0x800000000] -> false
+[INFO 12.265974s] 	[0x421000, 0x422000] -> false
+[DEBUG 12.270365s] L2 entry: type=1 (1=table, 3=block) value=0x95E003
+[DEBUG 12.276598s] COW recognized at L3[32], PTE=0xE0000000940FCB
+[DEBUG 12.282529s] Syscall Number: 135
+[DEBUG 12.285996s] Syscall Number: 135
+[DEBUG 12.289507s] EL0 fault @ 0x7FFFFFAD0 (idx0=0 idx1=31 idx2=511 idx3=511)
+[DEBUG 12.296441s] VMAs found for process: 
+[INFO 12.300393s] 	[0x7FFE00000, 0x800000000] -> true
+[INFO 12.305222s] 	[0x421000, 0x422000] -> false
+[DEBUG 12.309614s] L2 entry: type=1 (1=table, 3=block) value=0x933003
+[DEBUG 12.315846s] COW recognized at L3[511], PTE=0xE000000094DFCB
+[DEBUG 12.321850s] Trying to coalesce pfn 0x94D of order 0 with buddy_pfn 0x94C
+[DEBUG 12.328933s] Syscall Number: 95
+[INFO 12.332355s] Checking children for pid 4...
+[INFO 12.336743s] Child found: 4
+[DEBUG 12.339740s] EL0 fault @ 0x420638 (idx0=0 idx1=0 idx2=2 idx3=32)
+[DEBUG 12.346051s] VMAs found for process: 
+[INFO 12.350002s] 	[0x7FFE00000, 0x800000000] -> false
+[INFO 12.354919s] 	[0x421000, 0x422000] -> false
+[DEBUG 12.359311s] L2 entry: type=1 (1=table, 3=block) value=0x95E003
+[DEBUG 12.365543s] COW recognized at L3[32], PTE=0xE0000000959FCB
+[DEBUG 12.371459s] Trying to coalesce pfn 0x959 of order 0 with buddy_pfn 0x958
+[DEBUG 12.378543s] Syscall Number: 135
+[DEBUG 12.382053s] Syscall Number: 135
+[DEBUG 12.385611s] Syscall Number: 66
+Attempting to open binary '/bin/cat'
+[DEBUG 12.392332s] Syscall Number: 221
+[INFO 12.395836s] Opening path '/bin/cat'
+[INFO 12.399666s] Looking up 'bin'...
+[INFO 12.414346s] Found inode number: 7340033
+[INFO 12.428987s] Looking up 'cat'...
+[INFO 12.442948s] Found inode number: 7340038
+[INFO 12.457593s] '/bin/cat' resolved successfully.
+[INFO 12.472910s] ELF Header:
+[INFO 12.474847s]   Type: 2
+[INFO 12.477393s]   Machine: 183
+[INFO 12.480379s]   Version: 1
+[INFO 12.483188s]   Entry point: 0x400274
+[INFO 12.486964s]   Program header offset: 64
+[INFO 12.491090s]   Section header offset: 126688
+[INFO 12.495569s]   Flags: 0x0
+[INFO 12.498378s]   ELF header size: 64
+[INFO 12.501978s]   Program header entry size: 56
+[INFO 12.506456s]   Program header entry count: 5
+[INFO 12.510934s]   Section header entry size: 64
+[INFO 12.515412s]   Section header entry count: 25
+[INFO 12.519978s]   Section header string table index: 24
+[INFO 12.525347s] ARG 0: cat
+[INFO 12.527794s] ARG 1: test.txt
+[INFO 12.530879s] Program header 1:
+[INFO 12.534115s]   Type: 1
+[INFO 12.536661s]   Flags: 0x5
+[INFO 12.539470s]   Offset: 0
+[INFO 12.542192s]   Virtual address: 0x400000
+[INFO 12.637490s] Program header 2:
+[INFO 12.639954s]   Type: 1
+[INFO 12.642500s]   Flags: 0x6
+[INFO 12.645310s]   Offset: 65400
+[INFO 12.648383s]   Virtual address: 0x41FF78
+[DEBUG 12.652598s] Allocated buffer block at 0xFFFF800000969000
+[DEBUG 12.692112s] Trying to coalesce pfn 0x969 of order 0 with buddy_pfn 0x968
+[INFO 12.698459s] Program header 3:
+[INFO 12.701688s]   Type: 4
+[INFO 12.704234s]   Flags: 0x4
+[INFO 12.707044s]   Offset: 344
+[INFO 12.709942s]   Virtual address: 0x400158
+[INFO 12.714069s] Program header 4:
+[INFO 12.717317s]   Type: 1685382481
+[INFO 12.720654s]   Flags: 0x6
+[INFO 12.723463s]   Offset: 0
+[INFO 12.726185s]   Virtual address: 0x0
+[INFO 12.729874s] Program header 5:
+[INFO 12.733122s]   Type: 1685382482
+[INFO 12.736458s]   Flags: 0x4
+[INFO 12.739268s]   Offset: 65400
+[INFO 12.742341s]   Virtual address: 0x41FF78
+[DEBUG 12.746482s] Syscall Number: 96
+[DEBUG 12.749906s] Syscall Number: 56
+[INFO 12.753321s] Opening path 'test.txt'
+[INFO 12.757108s] Relative pathname requested: 'test.txt'
+[INFO 12.762359s] Looking up 'test.txt'...
+[INFO 12.777484s] Found inode number: 14
+[INFO 12.791689s] 'test.txt' resolved successfully.
+[DEBUG 12.795616s] Syscall Number: 214
+[INFO 12.799070s] Heap VMA not initialized.
+[DEBUG 12.803048s] Syscall Number: 214
+[INFO 12.806534s] Found heap VMA with [0x421000, 0x421000]
+[DEBUG 12.811805s] EL0 fault @ 0x421000 (idx0=0 idx1=0 idx2=2 idx3=33)
+[DEBUG 12.818123s] VMAs found for process: 
+[INFO 12.822074s] 	[0x7FFE00000, 0x800000000] -> false
+[INFO 12.826991s] 	[0x421000, 0x422000] -> true
+[DEBUG 12.831296s] L2 entry: type=1 (1=table, 3=block) value=0x957003
+[DEBUG 12.837528s] Page not marked for COW.
+[DEBUG 12.841539s] Syscall Number: 214
+[INFO 12.844992s] Found heap VMA with [0x421000, 0x422000]
+[DEBUG 12.850266s] Syscall Number: 62
+[DEBUG 12.853689s] Syscall Number: 65
+[DEBUG 12.868417s] Syscall Number: 65
+[DEBUG 12.871071s] Syscall Number: 29
+[INFO 12.874481s] Handling IOCTL Request: fd=1, cmd=0x5413, arg=0x7FFFFFE78
+[DEBUG 12.881243s] FD: 9539904, CMD: 0x5413, ARG: 0x7FFFFFE78
+[DEBUG 12.886776s] Syscall Number: 66
+This is the third and final test.
+
+:D
+
+[DEBUG 12.893980s] Syscall Number: 66
+
+[DEBUG 12.897585s] Syscall Number: 94
+[INFO 12.900999s] Current running process number: 4
+[DEBUG 12.905661s] Trying to coalesce pfn 0x94B of order 0 with buddy_pfn 0x94A
+[ERROR 12.912789s] Could not find pid '4' to profile.
+Pages free: [259735/262144] | 99.081039%
+[DEBUG 12.934864s] Trying to coalesce pfn 0x955 of order 0 with buddy_pfn 0x954
+[DEBUG 12.941971s] Trying to coalesce pfn 0x960 of order 0 with buddy_pfn 0x961
+[DEBUG 12.949083s] Trying to coalesce pfn 0x961 of order 0 with buddy_pfn 0x960
+[DEBUG 12.956191s] Coalescing pfn 0x961 with pfn 0x960
+[DEBUG 12.961110s] Trying to coalesce pfn 0x960 of order 1 with buddy_pfn 0x962
+[DEBUG 12.968225s] Trying to coalesce pfn 0x962 of order 0 with buddy_pfn 0x963
+[DEBUG 12.975337s] Trying to coalesce pfn 0x963 of order 0 with buddy_pfn 0x962
+[DEBUG 12.982445s] Coalescing pfn 0x963 with pfn 0x962
+[DEBUG 12.987363s] Trying to coalesce pfn 0x962 of order 1 with buddy_pfn 0x960
+[DEBUG 12.994474s] Coalescing pfn 0x962 with pfn 0x960
+[DEBUG 12.999392s] Trying to coalesce pfn 0x960 of order 2 with buddy_pfn 0x964
+[DEBUG 13.006508s] Trying to coalesce pfn 0x964 of order 0 with buddy_pfn 0x965
+[DEBUG 13.013619s] Trying to coalesce pfn 0x965 of order 0 with buddy_pfn 0x964
+[DEBUG 13.020728s] Coalescing pfn 0x965 with pfn 0x964
+[DEBUG 13.025646s] Trying to coalesce pfn 0x964 of order 1 with buddy_pfn 0x966
+[DEBUG 13.032760s] Trying to coalesce pfn 0x966 of order 0 with buddy_pfn 0x967
+[DEBUG 13.039883s] Trying to coalesce pfn 0x967 of order 0 with buddy_pfn 0x966
+[DEBUG 13.046981s] Coalescing pfn 0x967 with pfn 0x966
+[DEBUG 13.051899s] Trying to coalesce pfn 0x966 of order 1 with buddy_pfn 0x964
+[DEBUG 13.059010s] Coalescing pfn 0x966 with pfn 0x964
+[DEBUG 13.063928s] Trying to coalesce pfn 0x964 of order 2 with buddy_pfn 0x960
+[DEBUG 13.071039s] Coalescing pfn 0x964 with pfn 0x960
+[DEBUG 13.075958s] Trying to coalesce pfn 0x960 of order 3 with buddy_pfn 0x968
+[DEBUG 13.083073s] Trying to coalesce pfn 0x968 of order 0 with buddy_pfn 0x969
+[DEBUG 13.090185s] Trying to coalesce pfn 0x969 of order 0 with buddy_pfn 0x968
+[DEBUG 13.097292s] Coalescing pfn 0x969 with pfn 0x968
+[DEBUG 13.102211s] Trying to coalesce pfn 0x968 of order 1 with buddy_pfn 0x96A
+[DEBUG 13.109321s] Coalescing pfn 0x968 with pfn 0x96A
+[DEBUG 13.114240s] Trying to coalesce pfn 0x968 of order 2 with buddy_pfn 0x96C
+[DEBUG 13.121351s] Coalescing pfn 0x968 with pfn 0x96C
+[DEBUG 13.126269s] Trying to coalesce pfn 0x968 of order 3 with buddy_pfn 0x960
+[DEBUG 13.133380s] Coalescing pfn 0x968 with pfn 0x960
+[DEBUG 13.138299s] Trying to coalesce pfn 0x960 of order 4 with buddy_pfn 0x970
+[DEBUG 13.145409s] Coalescing pfn 0x960 with pfn 0x970
+[DEBUG 13.150329s] Trying to coalesce pfn 0x960 of order 5 with buddy_pfn 0x940
+[DEBUG 13.157641s] Trying to coalesce pfn 0x957 of order 0 with buddy_pfn 0x956
+[DEBUG 13.164765s] Trying to coalesce pfn 0x956 of order 0 with buddy_pfn 0x957
+[DEBUG 13.171662s] Coalescing pfn 0x956 with pfn 0x957
+[DEBUG 13.176581s] Trying to coalesce pfn 0x956 of order 1 with buddy_pfn 0x954
+[DEBUG 13.184134s] Trying to coalesce pfn 0x951 of order 0 with buddy_pfn 0x950
+[DEBUG 13.190808s] Trying to coalesce pfn 0x954 of order 0 with buddy_pfn 0x955
+[DEBUG 13.197916s] Coalescing pfn 0x954 with pfn 0x955
+[DEBUG 13.202834s] Trying to coalesce pfn 0x954 of order 1 with buddy_pfn 0x956
+[DEBUG 13.209945s] Coalescing pfn 0x954 with pfn 0x956
+[DEBUG 13.214864s] Trying to coalesce pfn 0x954 of order 2 with buddy_pfn 0x950
+[DEBUG 13.221978s] Trying to coalesce pfn 0x953 of order 0 with buddy_pfn 0x952
+[DEBUG 13.229289s] Trying to coalesce pfn 0x952 of order 0 with buddy_pfn 0x953
+[DEBUG 13.236198s] Coalescing pfn 0x952 with pfn 0x953
+[DEBUG 13.241116s] Trying to coalesce pfn 0x952 of order 1 with buddy_pfn 0x950
+[DEBUG 13.248443s] Trying to coalesce pfn 0x959 of order 0 with buddy_pfn 0x958
+[ERROR 13.255342s] Could not find pid '4' to profile.
+Pages free: [259753/262144] | 99.087905%
+[DEBUG 13.277431s] Trying to coalesce pfn 0x944 of order 1 with buddy_pfn 0x946
 </script>
 
 <script>
